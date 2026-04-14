@@ -1,0 +1,3664 @@
+<!DOCTYPE html>
+<html lang="es-EC">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="robots" content="index, follow"/>
+<meta name="theme-color" content="#08142A"/>
+<title>ViaSeguro.EC — Transporte VIP Interprovincial Ecuador</title>
+<meta name="description" content="Viaje seguro entre ciudades. Conductores verificados, GPS en tiempo real, pago desde la app. La plataforma de transporte VIP más confiable de Ecuador."/>
+<link rel="canonical" href="https://viaseguro.ec/"/>
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="https://viaseguro.ec/"/>
+<meta property="og:title" content="ViaSeguro.EC — Transporte VIP Interprovincial Ecuador"/>
+<meta property="og:description" content="Viaje seguro entre ciudades. Conductores verificados, GPS en tiempo real. La plataforma de transporte VIP más confiable de Ecuador."/>
+<meta property="og:locale" content="es_EC"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="ViaSeguro.EC — Transporte VIP Interprovincial"/>
+<meta name="twitter:description" content="Viaje seguro entre ciudades. Conductores verificados, GPS en tiempo real."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;0,900;1,400;1,700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<style>
+/* ─── RESET & BASE ─── */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+html{scroll-padding-top:74px}
+:root{
+  --navy:#08142A;
+  --navy2:#0C1C38;
+  --navy3:#112240;
+  --gold:#C9A84C;
+  --gold2:#DDB96A;
+  --gold-faint:rgba(201,168,76,0.1);
+  --gold-border:rgba(201,168,76,0.25);
+  --black:#04080F;
+  --white:#F2EDE3;
+  --dim:rgba(242,237,227,0.5);
+  --dim2:rgba(242,237,227,0.72);
+  --serif:'Cormorant Garamond',Georgia,serif;
+  --sans:'Outfit',sans-serif;
+  --radius:3px;
+  --nav-h:74px;
+  --error:#E05252;
+  --success:#4CAF82;
+}
+body{font-family:var(--sans);background:var(--black);color:var(--white);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+::-webkit-scrollbar{width:3px}
+::-webkit-scrollbar-thumb{background:var(--gold);border-radius:2px}
+a{text-decoration:none;color:inherit}
+img{display:block;max-width:100%}
+
+/* ─── NAV ─── */
+.main-nav{
+  position:fixed;top:0;left:0;right:0;z-index:300;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:0 60px;height:var(--nav-h);
+  background:rgba(4,8,15,0.85);
+  backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);
+  border-bottom:1px solid rgba(201,168,76,0.08);
+  transition:background 0.4s;
+}
+.main-nav.solid{background:rgba(4,8,15,0.98)}
+.nav-logo{
+  font-family:var(--serif);font-size:21px;font-weight:700;
+  color:var(--white);letter-spacing:0.03em;
+  display:flex;align-items:baseline;flex-shrink:0;
+}
+.nav-logo .dot{color:var(--gold)}
+.nav-logo .ext{font-size:13px;font-weight:300;color:var(--gold);letter-spacing:0.18em;margin-left:1px}
+.nav-center{display:flex;gap:36px;list-style:none}
+.nav-center a{font-size:11px;font-weight:400;letter-spacing:0.12em;text-transform:uppercase;color:var(--dim);transition:color 0.2s}
+.nav-center a:hover{color:var(--gold)}
+.nav-right{display:flex;gap:10px;align-items:center;flex-shrink:0}
+.nav-btn-ghost{
+  font-size:11px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;
+  color:var(--white);border:1px solid rgba(242,237,227,0.2);
+  padding:10px 20px;border-radius:var(--radius);
+  transition:border-color 0.2s,color 0.2s;white-space:nowrap;
+}
+.nav-btn-ghost:hover{border-color:var(--gold);color:var(--gold)}
+.nav-btn-solid{
+  font-size:11px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;
+  color:var(--navy);background:var(--gold);
+  padding:10px 20px;border-radius:var(--radius);
+  transition:background 0.2s,transform 0.12s;white-space:nowrap;
+}
+.nav-btn-solid:hover{background:var(--gold2);transform:translateY(-1px)}
+.burger{
+  display:none;flex-direction:column;justify-content:center;gap:5px;
+  cursor:pointer;border:none;background:none;padding:6px;width:36px;height:36px;
+}
+.burger span{display:block;width:22px;height:1px;background:var(--white);transition:transform 0.3s,opacity 0.3s}
+.burger.open span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.mob-nav{
+  display:none;position:fixed;top:var(--nav-h);left:0;right:0;z-index:299;
+  background:rgba(4,8,15,0.99);
+  border-bottom:1px solid var(--gold-border);
+  flex-direction:column;
+}
+.mob-nav a{
+  display:block;padding:16px 32px;
+  font-size:13px;letter-spacing:0.08em;text-transform:uppercase;
+  color:var(--dim);border-bottom:1px solid rgba(242,237,227,0.04);
+  transition:color 0.2s,padding-left 0.2s;
+}
+.mob-nav a:hover{color:var(--gold);padding-left:40px}
+.mob-divider{height:1px;background:var(--gold-border);margin:8px 0}
+.mob-cta{
+  background:var(--gold)!important;color:var(--navy)!important;
+  font-weight:600!important;text-align:center;
+  margin:16px 32px 24px!important;border-radius:var(--radius);
+  padding:16px 32px!important;border-bottom:none!important;
+  letter-spacing:0.1em!important;
+}
+.mob-cta:hover{background:var(--gold2)!important;padding-left:32px!important}
+
+/* ─── HERO ─── */
+#hero{
+  position:relative;min-height:100vh;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  text-align:center;padding:calc(var(--nav-h) + 40px) 40px 120px;overflow:hidden;
+}
+.hero-bg{
+  position:absolute;inset:0;
+  background:
+    radial-gradient(ellipse 110% 65% at 50% -5%,rgba(201,168,76,0.09) 0%,transparent 60%),
+    linear-gradient(168deg,var(--navy2) 0%,var(--black) 55%);
+}
+.hero-grid{
+  position:absolute;inset:0;
+  background-image:
+    linear-gradient(rgba(201,168,76,0.032) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(201,168,76,0.032) 1px,transparent 1px);
+  background-size:80px 80px;
+  mask-image:radial-gradient(ellipse 80% 70% at 50% 35%,black 10%,transparent 100%);
+  -webkit-mask-image:radial-gradient(ellipse 80% 70% at 50% 35%,black 10%,transparent 100%);
+}
+.hero-top-line{
+  position:absolute;top:0;left:50%;transform:translateX(-50%);
+  width:1px;height:var(--nav-h);
+  background:linear-gradient(to bottom,transparent,rgba(201,168,76,0.5));
+}
+.hero-inner{position:relative;max-width:860px;margin:0 auto;width:100%}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:10px;
+  font-size:10px;font-weight:500;letter-spacing:0.22em;text-transform:uppercase;
+  color:var(--gold);border:1px solid var(--gold-border);
+  padding:7px 18px;border-radius:20px;margin-bottom:44px;
+  opacity:0;animation:fadeUp 0.7s 0.1s ease forwards;
+}
+.hero-badge::before,.hero-badge::after{content:'';width:20px;height:1px;background:var(--gold);opacity:0.5}
+.hero-h1{
+  font-family:var(--serif);
+  font-size:clamp(60px,11vw,128px);
+  font-weight:900;line-height:0.9;letter-spacing:-0.025em;color:var(--white);
+  opacity:0;animation:fadeUp 0.85s 0.22s ease forwards;
+}
+.hero-h1 .gold{color:var(--gold)}
+.hero-h1 .ec{
+  display:block;font-size:clamp(20px,3.5vw,40px);
+  font-weight:300;letter-spacing:0.3em;color:var(--gold);margin-top:10px;
+}
+.hero-slogan{
+  font-family:var(--serif);font-style:italic;
+  font-size:clamp(16px,2.3vw,24px);font-weight:400;
+  color:var(--dim2);margin:36px auto 50px;max-width:520px;line-height:1.55;
+  opacity:0;animation:fadeUp 0.85s 0.4s ease forwards;
+}
+.hero-dual{
+  display:grid;grid-template-columns:1fr auto 1fr;align-items:stretch;
+  max-width:620px;margin:0 auto 68px;
+  opacity:0;animation:fadeUp 0.85s 0.55s ease forwards;
+}
+.hero-choice{
+  background:var(--navy2);border:1px solid var(--gold-border);
+  padding:26px 28px;
+  transition:background 0.25s,border-color 0.25s,transform 0.2s;
+  display:flex;flex-direction:column;align-items:center;gap:8px;
+}
+.hero-choice:first-child{border-radius:var(--radius) 0 0 var(--radius);border-right:none}
+.hero-choice:last-child{border-radius:0 var(--radius) var(--radius) 0;border-left:none}
+.hero-choice:hover{background:var(--navy3);border-color:var(--gold);transform:translateY(-3px)}
+.hero-choice:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.hero-choice-label{font-size:9px;font-weight:500;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold)}
+.hero-choice-title{font-family:var(--serif);font-size:22px;font-weight:700;color:var(--white)}
+.hero-choice-sub{font-size:12px;font-weight:300;color:var(--dim);line-height:1.5;text-align:center}
+.hero-divider{
+  width:1px;background:var(--gold-border);
+  display:flex;align-items:center;justify-content:center;
+}
+.hero-divider span{
+  font-family:var(--serif);font-size:13px;font-style:italic;color:var(--gold);
+  background:var(--black);padding:6px 4px;
+  writing-mode:vertical-rl;letter-spacing:0.1em;
+}
+.hero-trust{
+  display:flex;align-items:center;justify-content:center;gap:28px;flex-wrap:wrap;
+  opacity:0;animation:fadeUp 0.85s 0.7s ease forwards;
+}
+.trust-item{
+  display:flex;align-items:center;gap:8px;
+  font-size:12px;font-weight:300;color:var(--dim);letter-spacing:0.04em;
+}
+.trust-dot{width:4px;height:4px;border-radius:50%;background:var(--gold);flex-shrink:0}
+.hero-scroll{
+  position:absolute;bottom:32px;left:50%;transform:translateX(-50%);
+  display:flex;flex-direction:column;align-items:center;gap:8px;
+  opacity:0;animation:fadeIn 1s 1.3s ease forwards;
+  z-index:10;pointer-events:none;
+}
+.hero-scroll span{
+  font-size:9px;letter-spacing:0.2em;text-transform:uppercase;
+  color:var(--white);opacity:0.45;white-space:nowrap;
+}
+.scroll-bar{width:1px;height:48px;background:linear-gradient(to bottom,rgba(201,168,76,0.7),transparent);animation:scrollPulse 2s infinite}
+
+/* ─── SECTION BASE ─── */
+section{position:relative;padding:110px 60px}
+.inner{max-width:1160px;margin:0 auto}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:14px;
+  font-size:10px;font-weight:500;letter-spacing:0.22em;text-transform:uppercase;
+  color:var(--gold);margin-bottom:20px;
+}
+.eyebrow::before{content:'';width:32px;height:1px;background:var(--gold)}
+.sh{
+  font-family:var(--serif);
+  font-size:clamp(34px,5vw,62px);
+  font-weight:700;line-height:1.03;letter-spacing:-0.01em;
+  color:var(--white);margin-bottom:18px;
+}
+.sp{font-size:16px;font-weight:300;line-height:1.95;color:var(--dim2);max-width:560px}
+
+/* ─── SCROLL REVEAL ─── */
+.rev{opacity:0;transform:translateY(28px);transition:opacity 0.7s ease,transform 0.7s ease}
+.rev.on{opacity:1;transform:none}
+.rev-d1{transition-delay:0.1s}
+.rev-d2{transition-delay:0.2s}
+.rev-d3{transition-delay:0.3s}
+.rev-d4{transition-delay:0.4s}
+
+/* ─── QUIÉNES SOMOS ─── */
+#quienes{background:var(--navy)}
+.quienes-wrap{display:grid;grid-template-columns:1fr 1fr;gap:90px;align-items:center;margin-top:56px}
+.quienes-left p{font-size:16px;font-weight:300;line-height:2;color:var(--dim2);margin-bottom:20px}
+.quienes-left p:last-child{margin-bottom:0}
+.quienes-right{display:flex;flex-direction:column;gap:1px}
+.q-item{border-left:2px solid var(--gold-border);padding:22px 26px;transition:border-color 0.3s,background 0.3s}
+.q-item:hover{border-color:var(--gold);background:var(--gold-faint)}
+.q-item-t{font-family:var(--serif);font-size:19px;font-weight:600;color:var(--white);margin-bottom:6px}
+.q-item-d{font-size:13px;font-weight:300;color:var(--dim);line-height:1.7}
+
+/* ─── CÓMO FUNCIONA ─── */
+#como{background:var(--black)}
+.como-tabs{
+  display:inline-flex;gap:1px;margin-bottom:52px;
+  background:var(--gold-border);border-radius:var(--radius);overflow:hidden;
+}
+.como-tab{
+  font-size:11px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;
+  padding:12px 30px;cursor:pointer;background:var(--navy2);color:var(--dim);
+  transition:background 0.2s,color 0.2s;user-select:none;
+}
+.como-tab:hover:not(.active){background:var(--navy3);color:var(--white)}
+.como-tab.active{background:var(--gold);color:var(--navy)}
+.como-steps-wrap{display:none}
+.como-steps-wrap.active{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(201,168,76,0.07)}
+.como-step{background:var(--navy2);padding:42px 34px;position:relative;transition:background 0.3s}
+.como-step:hover{background:var(--navy3)}
+.como-step-num{font-family:var(--serif);font-size:44px;font-weight:900;color:rgba(201,168,76,0.1);line-height:1;margin-bottom:18px}
+.como-step-t{font-family:var(--serif);font-size:19px;font-weight:700;color:var(--white);margin-bottom:10px;line-height:1.2}
+.como-step-d{font-size:13px;font-weight:300;color:var(--dim);line-height:1.75}
+.como-step-arrow{
+  position:absolute;top:50%;right:-1px;transform:translateY(-50%);
+  width:0;height:0;
+  border-top:8px solid transparent;
+  border-bottom:8px solid transparent;
+  border-left:8px solid rgba(201,168,76,0.15);z-index:1;
+}
+.como-step:last-child .como-step-arrow{display:none}
+
+/* ─── SEGURIDAD ─── */
+#seguridad{background:var(--navy)}
+.seg-header{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:end;margin-bottom:60px}
+.seg-pull{background:var(--gold);border-radius:var(--radius);padding:34px 38px}
+.seg-pull-big{font-family:var(--serif);font-size:19px;font-weight:700;color:var(--navy);line-height:1.4;margin-bottom:10px}
+.seg-pull-sm{font-size:13px;color:rgba(8,20,42,0.68);line-height:1.7}
+.seg-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(201,168,76,0.07)}
+.seg-card{background:var(--navy2);padding:38px 32px;transition:background 0.3s}
+.seg-card:hover{background:var(--navy3)}
+.seg-card-tag{font-size:9px;font-weight:500;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+.seg-card-t{font-family:var(--serif);font-size:20px;font-weight:700;color:var(--white);margin-bottom:10px;line-height:1.2}
+.seg-card-d{font-size:13px;font-weight:300;color:var(--dim);line-height:1.8}
+
+/* ─── RUTAS ─── */
+#rutas{background:var(--black)}
+.rutas-wrap{display:grid;grid-template-columns:1fr 1fr;gap:90px;align-items:start;margin-top:56px}
+.rutas-p{font-size:16px;font-weight:300;line-height:1.95;color:var(--dim2);margin-bottom:20px}
+.rutas-callout{border-left:2px solid var(--gold);padding:20px 24px;background:var(--gold-faint);margin-top:32px}
+.rutas-callout p{font-family:var(--serif);font-style:italic;font-size:17px;color:var(--gold2);line-height:1.65;margin:0}
+.rutas-list{display:flex;flex-direction:column}
+.ruta-row{
+  display:flex;justify-content:space-between;align-items:center;
+  padding:17px 0;border-bottom:1px solid rgba(242,237,227,0.05);
+  transition:padding-left 0.25s;
+}
+.ruta-row:hover{padding-left:8px}
+.ruta-row:last-child{border-bottom:none}
+.ruta-name{font-family:var(--serif);font-size:22px;font-weight:600;color:var(--white)}
+.ruta-tag{font-size:10px;font-weight:400;letter-spacing:0.1em;text-transform:uppercase;color:var(--gold)}
+
+/* ─── CONDUCTORES ─── */
+#conductores{background:var(--navy)}
+.conductores-wrap{display:grid;grid-template-columns:1fr 1fr;gap:90px;align-items:start;margin-top:56px}
+.cond-left p{font-size:16px;font-weight:300;line-height:2;color:var(--dim2);margin-bottom:20px}
+.cond-benefits{display:flex;flex-direction:column;gap:1px}
+.cond-b{display:flex;gap:22px;align-items:flex-start;padding:18px 0;border-bottom:1px solid rgba(242,237,227,0.05)}
+.cond-b:last-child{border-bottom:none}
+.cond-b-num{font-family:var(--serif);font-size:13px;font-weight:400;color:var(--gold);opacity:0.55;flex-shrink:0;min-width:20px;padding-top:3px}
+.cond-b-t{font-family:var(--serif);font-size:18px;font-weight:600;color:var(--white);margin-bottom:4px}
+.cond-b-d{font-size:13px;font-weight:300;color:var(--dim);line-height:1.7}
+
+/* ─── PAGOS ─── */
+#pagos{background:var(--black)}
+.pagos-wrap{display:grid;grid-template-columns:5fr 4fr;gap:90px;align-items:center;margin-top:56px}
+.pagos-left p{font-size:16px;font-weight:300;line-height:2;color:var(--dim2);margin-bottom:20px}
+.pagos-methods{display:flex;flex-direction:column;margin-top:28px}
+.p-method{display:flex;justify-content:space-between;align-items:center;padding:13px 0;border-bottom:1px solid rgba(242,237,227,0.05)}
+.p-method:last-child{border-bottom:none}
+.p-method-n{font-size:15px;font-weight:300;color:var(--white)}
+.p-method-s{font-size:11px;font-weight:400;letter-spacing:0.08em;text-transform:uppercase;color:var(--gold)}
+.pagos-platforms{display:flex;flex-direction:column;gap:1px;margin-bottom:20px}
+.platform-row{
+  display:flex;justify-content:space-between;align-items:center;
+  padding:20px 24px;background:var(--navy2);
+  border:1px solid var(--gold-border);transition:border-color 0.25s;
+}
+.platform-row:hover{border-color:var(--gold)}
+.platform-n{font-family:var(--serif);font-size:22px;font-weight:700;color:var(--white)}
+.platform-t{font-size:10px;font-weight:400;letter-spacing:0.1em;text-transform:uppercase;color:var(--gold)}
+.pagos-note{font-size:13px;font-weight:300;color:var(--dim);line-height:1.7}
+
+/* ─── FAQ ─── */
+#faq{background:var(--navy)}
+.faq-wrap{display:grid;grid-template-columns:1fr 2fr;gap:90px;margin-top:56px;align-items:start}
+.faq-list{display:flex;flex-direction:column}
+.faq-item{border-bottom:1px solid rgba(242,237,227,0.07)}
+.faq-q{
+  display:flex;justify-content:space-between;align-items:center;
+  padding:20px 0;cursor:pointer;gap:20px;
+}
+.faq-q:hover .faq-q-text{color:var(--gold2)}
+.faq-q-text{font-family:var(--serif);font-size:19px;font-weight:600;color:var(--white);line-height:1.25;transition:color 0.2s}
+.faq-icon{
+  width:24px;height:24px;border-radius:50%;
+  border:1px solid var(--gold-border);flex-shrink:0;
+  display:flex;align-items:center;justify-content:center;
+  transition:background 0.2s,border-color 0.2s,transform 0.3s;
+}
+.faq-icon::before{content:'+';font-size:15px;color:var(--gold);line-height:1}
+.faq-item.open .faq-icon{background:var(--gold);border-color:var(--gold);transform:rotate(45deg)}
+.faq-item.open .faq-icon::before{color:var(--navy)}
+.faq-a{
+  max-height:0;overflow:hidden;
+  font-size:14px;font-weight:300;color:var(--dim2);line-height:1.85;
+  transition:max-height 0.45s ease,padding-bottom 0.3s ease;
+}
+.faq-item.open .faq-a{max-height:500px;padding-bottom:22px}
+
+/* ─── FORMULARIOS ─── */
+#registro-pasajero,#registro-conductor{background:var(--black)}
+.form-section-inner{max-width:760px;margin:0 auto}
+.form-card{
+  background:var(--navy2);
+  border:1px solid var(--gold-border);
+  border-radius:4px;
+  padding:52px 56px;margin-top:44px;
+}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.form-grid.full{grid-template-columns:1fr}
+.form-group{display:flex;flex-direction:column;gap:7px}
+.form-group.full{grid-column:1/-1}
+.form-label{
+  font-size:10px;font-weight:500;letter-spacing:0.16em;text-transform:uppercase;
+  color:var(--gold);
+}
+.form-input,.form-select,.form-textarea{
+  background:rgba(242,237,227,0.04);
+  border:1px solid rgba(242,237,227,0.12);
+  border-radius:var(--radius);
+  padding:13px 16px;
+  font-family:var(--sans);font-size:14px;font-weight:300;
+  color:var(--white);
+  outline:none;
+  transition:border-color 0.2s,background 0.2s;
+  width:100%;
+}
+.form-input::placeholder,.form-textarea::placeholder{color:rgba(242,237,227,0.25);font-weight:300}
+.form-input:focus,.form-select:focus,.form-textarea:focus{
+  border-color:var(--gold);
+  background:rgba(201,168,76,0.05);
+}
+.form-input.invalid,.form-select.invalid,.form-textarea.invalid{
+  border-color:var(--error);
+}
+.form-input.valid,.form-select.valid,.form-textarea.valid{
+  border-color:var(--success);
+}
+.form-select{
+  cursor:pointer;
+  appearance:none;-webkit-appearance:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23C9A84C' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;
+  background-position:right 14px center;
+  padding-right:40px;
+}
+.form-select option{background:var(--navy2);color:var(--white)}
+.form-textarea{resize:vertical;min-height:100px;line-height:1.6}
+.form-hint{font-size:11px;font-weight:300;color:var(--dim);margin-top:2px}
+.form-error{font-size:11px;color:var(--error);margin-top:2px;display:none}
+.form-group.has-error .form-error{display:block}
+.form-divider{height:1px;background:rgba(242,237,227,0.06);grid-column:1/-1;margin:8px 0}
+.form-section-title{
+  font-family:var(--serif);font-size:17px;font-weight:600;color:var(--gold);
+  grid-column:1/-1;margin-top:8px;padding-top:24px;border-top:1px solid rgba(242,237,227,0.06);
+}
+.form-section-title:first-child{border-top:none;margin-top:0;padding-top:0}
+.form-check{display:flex;align-items:flex-start;gap:12px;grid-column:1/-1;margin-top:8px}
+.form-check-input{
+  width:18px;height:18px;flex-shrink:0;margin-top:1px;
+  border:1px solid rgba(242,237,227,0.25);border-radius:2px;
+  background:rgba(242,237,227,0.04);cursor:pointer;
+  accent-color:var(--gold);
+}
+.form-check-label{font-size:13px;font-weight:300;color:var(--dim2);line-height:1.6}
+.form-check-label a{color:var(--gold);text-decoration:underline;text-underline-offset:3px}
+.form-check-label a:hover{color:var(--gold2)}
+.form-submit{
+  grid-column:1/-1;margin-top:12px;
+  font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;
+  color:var(--navy);background:var(--gold);
+  border:none;padding:18px 48px;border-radius:var(--radius);
+  cursor:pointer;transition:background 0.2s,transform 0.15s;
+  width:100%;
+}
+.form-submit:hover{background:var(--gold2);transform:translateY(-1px)}
+.form-submit:active{transform:translateY(0)}
+.form-submit:disabled{opacity:0.5;cursor:not-allowed;transform:none}
+.form-success{
+  display:none;text-align:center;padding:48px 32px;
+}
+.form-success.show{display:block}
+.form-success-icon{
+  width:56px;height:56px;border-radius:50%;
+  background:rgba(76,175,130,0.15);border:1px solid var(--success);
+  display:flex;align-items:center;justify-content:center;
+  margin:0 auto 20px;font-size:24px;
+}
+.form-success-title{font-family:var(--serif);font-size:28px;font-weight:700;color:var(--white);margin-bottom:10px}
+.form-success-text{font-size:15px;font-weight:300;color:var(--dim2);line-height:1.7}
+.form-body.hidden{display:none}
+
+/* ─── LEGAL ─── */
+#legal{background:var(--navy);padding:90px 60px}
+.legal-inner{max-width:800px;margin:0 auto;text-align:center}
+.legal-box{
+  background:var(--navy2);border:1px solid var(--gold-border);
+  border-radius:var(--radius);padding:50px 54px;margin-top:44px;text-align:left;
+}
+.legal-box p{font-size:15px;font-weight:300;line-height:2;color:var(--dim2);margin-bottom:16px}
+.legal-box p:last-child{margin-bottom:0}
+.legal-notice{border-left:2px solid var(--gold);padding:16px 22px;background:var(--gold-faint);margin-top:28px}
+.legal-notice p{font-size:13px;color:var(--gold2);line-height:1.7;margin:0}
+
+/* ─── FOOTER ─── */
+footer{background:var(--black);border-top:1px solid rgba(201,168,76,0.07);padding:68px 60px 32px}
+.foot-inner{max-width:1160px;margin:0 auto}
+.foot-top{
+  display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:52px;
+  padding-bottom:48px;border-bottom:1px solid rgba(242,237,227,0.05);margin-bottom:28px;
+}
+.foot-brand-logo{font-family:var(--serif);font-size:22px;font-weight:700;color:var(--white);margin-bottom:10px;display:flex;align-items:baseline}
+.foot-brand-logo .dot{color:var(--gold)}
+.foot-brand-logo .ext{font-size:13px;font-weight:300;color:var(--gold);letter-spacing:0.18em;margin-left:1px}
+.foot-brand-slogan{font-family:var(--serif);font-style:italic;font-size:14px;color:var(--dim);margin-bottom:14px;line-height:1.5}
+.foot-brand-desc{font-size:13px;font-weight:300;color:rgba(242,237,227,0.3);line-height:1.7}
+.foot-col-title{font-size:9px;font-weight:500;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);margin-bottom:20px}
+.foot-col ul{list-style:none;display:flex;flex-direction:column;gap:10px}
+.foot-col ul a{font-size:13px;font-weight:300;color:rgba(242,237,227,0.36);transition:color 0.2s,padding-left 0.2s}
+.foot-col ul a:hover{color:var(--white);padding-left:4px}
+.foot-bottom{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.foot-copy{font-size:11px;color:rgba(242,237,227,0.2);letter-spacing:0.05em}
+.foot-legal-note{font-size:11px;color:rgba(242,237,227,0.2);max-width:440px;text-align:right;line-height:1.5}
+
+/* ─── BUTTONS ─── */
+.btn-gold{
+  display:inline-block;
+  font-size:12px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;
+  color:var(--navy);background:var(--gold);
+  padding:16px 40px;border-radius:var(--radius);
+  transition:background 0.2s,transform 0.15s;
+}
+.btn-gold:hover{background:var(--gold2);transform:translateY(-2px)}
+.btn-outline{
+  display:inline-block;
+  font-size:12px;font-weight:400;letter-spacing:0.1em;text-transform:uppercase;
+  color:var(--white);background:transparent;
+  border:1px solid rgba(242,237,227,0.22);
+  padding:16px 40px;border-radius:var(--radius);
+  transition:border-color 0.2s,color 0.2s,transform 0.15s;
+}
+.btn-outline:hover{border-color:var(--gold);color:var(--gold);transform:translateY(-2px)}
+
+/* ─── CTA FINAL ─── */
+#cta{position:relative;padding:150px 60px;text-align:center;overflow:hidden;background:var(--navy)}
+.cta-bg{position:absolute;inset:0;background:radial-gradient(ellipse 90% 80% at 50% 120%,rgba(201,168,76,0.08) 0%,transparent 60%)}
+.cta-bottom-line{position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:1px;height:90px;background:linear-gradient(to top,transparent,rgba(201,168,76,0.4))}
+.cta-inner{position:relative;max-width:640px;margin:0 auto}
+.cta-eyebrow{font-size:10px;font-weight:500;letter-spacing:0.24em;text-transform:uppercase;color:var(--gold);margin-bottom:24px}
+.cta-h{font-family:var(--serif);font-size:clamp(42px,7vw,86px);font-weight:900;line-height:0.95;letter-spacing:-0.025em;color:var(--white);margin-bottom:20px}
+.cta-slogan{font-family:var(--serif);font-style:italic;font-size:clamp(16px,2vw,21px);color:var(--dim2);margin-bottom:48px;line-height:1.55}
+.cta-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.cta-disclaimer{margin-top:32px;font-size:11px;font-weight:300;color:rgba(242,237,227,0.22);letter-spacing:0.05em}
+
+/* ─── LOGIN MODAL ─── */
+.modal-overlay{
+  position:fixed;inset:0;z-index:500;
+  background:rgba(4,8,15,0.88);
+  backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
+  display:flex;align-items:center;justify-content:center;
+  padding:20px;
+  opacity:0;pointer-events:none;
+  transition:opacity 0.25s ease;
+}
+.modal-overlay.open{opacity:1;pointer-events:all}
+.modal-box{
+  background:var(--navy2);
+  border:1px solid var(--gold-border);
+  border-radius:4px;
+  width:100%;max-width:460px;
+  position:relative;
+  transform:translateY(16px);
+  transition:transform 0.3s ease;
+  overflow:hidden;
+}
+.modal-overlay.open .modal-box{transform:translateY(0)}
+.modal-tabs{
+  display:flex;border-bottom:1px solid rgba(242,237,227,0.07);
+}
+.modal-tab{
+  flex:1;padding:18px;text-align:center;cursor:pointer;
+  font-size:11px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;
+  color:var(--dim);background:transparent;border:none;
+  border-bottom:2px solid transparent;margin-bottom:-1px;
+  transition:color 0.2s,border-color 0.2s;
+}
+.modal-tab.active{color:var(--gold);border-bottom-color:var(--gold)}
+.modal-tab:hover:not(.active){color:var(--white)}
+.modal-body{padding:36px 40px 40px}
+.modal-logo{
+  font-family:var(--serif);font-size:18px;font-weight:700;
+  color:var(--white);text-align:center;margin-bottom:24px;
+  display:flex;align-items:baseline;justify-content:center;gap:0;
+}
+.modal-logo .dot{color:var(--gold)}
+.modal-logo .ext{font-size:12px;font-weight:300;color:var(--gold);letter-spacing:0.18em}
+.modal-title{
+  font-family:var(--serif);font-size:24px;font-weight:700;
+  color:var(--white);text-align:center;margin-bottom:6px;
+}
+.modal-sub{
+  font-size:13px;font-weight:300;color:var(--dim);
+  text-align:center;margin-bottom:28px;line-height:1.6;
+}
+.modal-form{display:flex;flex-direction:column;gap:16px}
+.modal-close{
+  position:absolute;top:14px;right:14px;
+  background:none;border:none;cursor:pointer;
+  color:var(--dim);padding:6px;border-radius:2px;
+  transition:color 0.2s;
+}
+.modal-close:hover{color:var(--white)}
+.modal-divider{
+  display:flex;align-items:center;gap:12px;
+  font-size:11px;color:var(--dim);letter-spacing:0.08em;margin:4px 0;
+}
+.modal-divider::before,.modal-divider::after{
+  content:'';flex:1;height:1px;background:rgba(242,237,227,0.08);
+}
+.modal-forgot{
+  font-size:12px;font-weight:300;color:var(--gold);
+  text-align:right;cursor:pointer;margin-top:-8px;
+  text-decoration:underline;text-underline-offset:3px;
+  background:none;border:none;
+}
+.modal-forgot:hover{color:var(--gold2)}
+.modal-submit{
+  font-family:var(--sans);font-size:13px;font-weight:600;
+  letter-spacing:0.1em;text-transform:uppercase;
+  color:var(--navy);background:var(--gold);
+  border:none;padding:16px;border-radius:var(--radius);
+  cursor:pointer;transition:background 0.2s,transform 0.15s;
+  width:100%;margin-top:4px;
+}
+.modal-submit:hover{background:var(--gold2);transform:translateY(-1px)}
+.modal-submit:disabled{opacity:0.5;cursor:not-allowed;transform:none}
+.modal-switch{
+  text-align:center;font-size:13px;font-weight:300;
+  color:var(--dim);margin-top:20px;padding-top:20px;
+  border-top:1px solid rgba(242,237,227,0.06);
+}
+.modal-switch a{color:var(--gold);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.modal-switch a:hover{color:var(--gold2)}
+.modal-error-banner{
+  background:rgba(224,82,82,0.1);border:1px solid var(--error);
+  border-radius:var(--radius);padding:12px 16px;
+  font-size:13px;color:var(--error);line-height:1.5;
+  display:none;
+}
+.modal-error-banner.show{display:block}
+.modal-success-banner{
+  background:rgba(76,175,130,0.1);border:1px solid var(--success);
+  border-radius:var(--radius);padding:12px 16px;
+  font-size:13px;color:var(--success);line-height:1.5;
+  display:none;text-align:center;
+}
+.modal-success-banner.show{display:block}
+
+/* Dashboard (post-login) */
+.dashboard-overlay{
+  position:fixed;inset:0;z-index:400;
+  background:var(--black);
+  display:none;flex-direction:column;
+  overflow-y:auto;
+}
+.dashboard-overlay.open{display:flex}
+.dash-nav{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:0 48px;height:var(--nav-h);
+  background:rgba(4,8,15,0.95);
+  border-bottom:1px solid rgba(201,168,76,0.1);
+  flex-shrink:0;
+}
+.dash-nav-logo{font-family:var(--serif);font-size:20px;font-weight:700;color:var(--white);display:flex;align-items:baseline}
+.dash-nav-logo .dot{color:var(--gold)}
+.dash-nav-logo .ext{font-size:12px;font-weight:300;color:var(--gold);letter-spacing:0.18em}
+.dash-nav-right{display:flex;align-items:center;gap:16px}
+.dash-user-name{font-size:13px;font-weight:400;color:var(--dim2)}
+.dash-logout{
+  font-size:11px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;
+  color:var(--dim);background:none;border:1px solid rgba(242,237,227,0.12);
+  padding:8px 16px;border-radius:var(--radius);cursor:pointer;
+  transition:border-color 0.2s,color 0.2s;
+}
+.dash-logout:hover{border-color:var(--gold);color:var(--gold)}
+.dash-body{flex:1;max-width:900px;width:100%;margin:0 auto;padding:52px 32px}
+.dash-welcome{
+  font-family:var(--serif);font-size:clamp(28px,5vw,48px);
+  font-weight:700;color:var(--white);margin-bottom:6px;
+}
+.dash-welcome span{color:var(--gold)}
+.dash-role-badge{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:10px;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;
+  color:var(--gold);border:1px solid var(--gold-border);
+  padding:5px 14px;border-radius:20px;margin-bottom:40px;margin-top:8px;
+}
+.dash-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1px;background:rgba(201,168,76,0.07);margin-bottom:40px}
+.dash-card{
+  background:var(--navy2);padding:32px 28px;
+  transition:background 0.2s;
+}
+.dash-card:hover{background:var(--navy3)}
+.dash-card-label{font-size:10px;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+.dash-card-value{font-family:var(--serif);font-size:32px;font-weight:700;color:var(--white);line-height:1}
+.dash-card-sub{font-size:13px;font-weight:300;color:var(--dim);margin-top:6px}
+.dash-section-title{
+  font-family:var(--serif);font-size:22px;font-weight:700;
+  color:var(--white);margin-bottom:20px;
+  padding-bottom:14px;border-bottom:1px solid rgba(242,237,227,0.07);
+}
+.dash-info-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(201,168,76,0.07);margin-bottom:32px}
+.dash-info-item{background:var(--navy2);padding:20px 24px}
+.dash-info-label{font-size:10px;font-weight:500;letter-spacing:0.15em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
+.dash-info-value{font-size:15px;font-weight:300;color:var(--white)}
+.dash-alert{
+  background:rgba(201,168,76,0.06);border:1px solid var(--gold-border);
+  border-radius:var(--radius);padding:20px 24px;
+  font-size:14px;font-weight:300;color:var(--dim2);line-height:1.7;
+  display:flex;align-items:flex-start;gap:14px;
+}
+.dash-alert-icon{color:var(--gold);flex-shrink:0;margin-top:2px}
+@media(max-width:768px){
+  .dash-nav{padding:0 20px}
+  .dash-body{padding:32px 20px}
+  .dash-info-grid{grid-template-columns:1fr}
+  .modal-body{padding:28px 24px 32px}
+}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes scrollPulse{0%,100%{opacity:0.25}50%{opacity:1}}
+
+/* ─── RESPONSIVE ─── */
+@media(max-width:1024px){
+  .main-nav{padding:0 28px}
+  section{padding:80px 28px}
+  #hero{padding:calc(var(--nav-h) + 32px) 28px 64px}
+  #legal,#cta,footer{padding-left:28px;padding-right:28px}
+  .quienes-wrap,.rutas-wrap,.conductores-wrap,.pagos-wrap,.faq-wrap,.seg-header{
+    grid-template-columns:1fr;gap:44px;
+  }
+  .como-steps-wrap.active{grid-template-columns:1fr 1fr}
+  .seg-grid{grid-template-columns:1fr 1fr}
+  .foot-top{grid-template-columns:1fr 1fr;gap:36px}
+  .hero-dual{max-width:100%}
+  .form-card{padding:36px 32px}
+  #registro-pasajero,#registro-conductor{padding-left:28px;padding-right:28px}
+}
+@media(max-width:768px){
+  .nav-center,.nav-right{display:none}
+  .burger{display:flex}
+  .como-steps-wrap.active{grid-template-columns:1fr}
+  .como-step-arrow{display:none}
+  .seg-grid{grid-template-columns:1fr}
+  .hero-dual{grid-template-columns:1fr;max-width:340px}
+  .hero-divider{display:none}
+  .hero-choice:first-child{border-radius:var(--radius) var(--radius) 0 0;border-right:1px solid var(--gold-border);border-bottom:none}
+  .hero-choice:last-child{border-radius:0 0 var(--radius) var(--radius);border-left:1px solid var(--gold-border);border-top:none}
+  .foot-top{grid-template-columns:1fr}
+  .foot-bottom{flex-direction:column;align-items:flex-start}
+  .foot-legal-note{text-align:left}
+  .legal-box{padding:32px 24px}
+  #cta{padding:90px 28px}
+  .form-grid{grid-template-columns:1fr}
+  .form-group.full,.form-section-title,.form-check,.form-submit,.form-divider{grid-column:1}
+  .form-card{padding:28px 20px}
+}
+
+/* ─── REGISTRO MULTI-PASO ─── */
+.form-section-inner{max-width:700px;margin:0 auto}
+
+/* Progress bar */
+.reg-progress{
+  display:flex;align-items:center;justify-content:center;
+  gap:0;margin-bottom:56px;
+}
+.reg-step{
+  display:flex;flex-direction:column;align-items:center;gap:8px;
+  position:relative;
+}
+.reg-step-num{
+  width:36px;height:36px;border-radius:50%;
+  border:1px solid rgba(242,237,227,0.15);
+  display:flex;align-items:center;justify-content:center;
+  font-size:13px;font-weight:500;color:var(--dim);
+  background:transparent;
+  transition:all 0.3s;
+}
+.reg-step.active .reg-step-num{
+  background:var(--gold);border-color:var(--gold);
+  color:var(--navy);font-weight:600;
+}
+.reg-step.done .reg-step-num{
+  background:rgba(76,175,130,0.15);border-color:var(--success);
+  color:var(--success);
+}
+.reg-step-label{
+  font-size:10px;font-weight:400;letter-spacing:0.1em;text-transform:uppercase;
+  color:var(--dim);white-space:nowrap;
+  transition:color 0.3s;
+}
+.reg-step.active .reg-step-label{color:var(--gold)}
+.reg-step.done .reg-step-label{color:var(--success)}
+.reg-step-line{
+  width:80px;height:1px;
+  background:rgba(242,237,227,0.1);
+  margin-bottom:22px;flex-shrink:0;
+  transition:background 0.4s;
+}
+.reg-step-line.done{background:var(--success);opacity:0.5}
+
+/* Panels */
+.reg-panel{display:none}
+.reg-panel.active{display:block}
+
+/* Photo upload */
+.photo-upload-area{
+  display:flex;justify-content:center;
+  cursor:pointer;
+  margin-bottom:4px;
+}
+.photo-preview{
+  width:140px;height:140px;border-radius:50%;
+  border:2px dashed var(--gold-border);
+  display:flex;align-items:center;justify-content:center;
+  overflow:hidden;
+  transition:border-color 0.2s,background 0.2s;
+  background:rgba(201,168,76,0.04);
+  position:relative;
+}
+.photo-preview:hover{border-color:var(--gold);background:rgba(201,168,76,0.08)}
+.photo-preview img{width:100%;height:100%;object-fit:cover;border-radius:50%}
+.photo-placeholder{
+  display:flex;flex-direction:column;align-items:center;gap:6px;
+  padding:16px;
+}
+.photo-placeholder-icon{color:var(--gold);opacity:0.7}
+.photo-placeholder-text{
+  font-size:12px;font-weight:500;color:var(--gold);letter-spacing:0.06em;
+  text-transform:uppercase;
+}
+.photo-placeholder-hint{
+  font-size:10px;color:var(--dim);text-align:center;line-height:1.4;
+}
+.photo-upload-area.has-photo .photo-preview{border-style:solid;border-color:var(--gold)}
+
+/* Doc upload */
+.doc-upload-area{
+  border:1px dashed var(--gold-border);
+  border-radius:var(--radius);
+  padding:28px 24px;cursor:pointer;
+  display:flex;justify-content:center;
+  transition:border-color 0.2s,background 0.2s;
+  background:rgba(201,168,76,0.02);
+}
+.doc-upload-area:hover{border-color:var(--gold);background:rgba(201,168,76,0.06)}
+.doc-upload-area.has-file{border-style:solid;border-color:var(--success)}
+.doc-preview-inner{
+  display:flex;flex-direction:column;align-items:center;gap:8px;
+  pointer-events:none;
+}
+.doc-upload-icon{color:var(--gold);opacity:0.7}
+.doc-upload-text{font-size:13px;font-weight:500;color:var(--gold);letter-spacing:0.06em}
+.doc-upload-hint{font-size:12px;color:var(--dim);text-align:center;line-height:1.5}
+.doc-upload-area.has-file .doc-upload-text{color:var(--success)}
+.doc-upload-area.has-file .doc-upload-icon{color:var(--success)}
+
+/* Doc tips */
+.doc-tips{
+  background:rgba(242,237,227,0.03);
+  border:1px solid rgba(242,237,227,0.06);
+  border-radius:var(--radius);
+  padding:16px 20px;
+  display:flex;flex-direction:column;gap:8px;
+}
+.doc-tip{
+  display:flex;align-items:flex-start;gap:10px;
+  font-size:12px;font-weight:300;color:var(--dim);line-height:1.5;
+}
+.doc-tip-icon{
+  font-size:11px;font-weight:600;
+  color:var(--gold);flex-shrink:0;margin-top:1px;
+}
+.doc-tips .doc-tip:last-child .doc-tip-icon{color:var(--error)}
+
+/* Password */
+.password-wrap{position:relative}
+.password-wrap .form-input{padding-right:44px}
+.password-toggle{
+  position:absolute;right:12px;top:50%;transform:translateY(-50%);
+  background:none;border:none;cursor:pointer;
+  color:var(--dim);padding:4px;
+  transition:color 0.2s;
+}
+.password-toggle:hover{color:var(--gold)}
+.password-strength{
+  height:3px;background:rgba(242,237,227,0.08);
+  border-radius:2px;margin-top:6px;overflow:hidden;
+}
+.pwd-bar{
+  height:100%;width:0;border-radius:2px;
+  transition:width 0.3s,background 0.3s;
+}
+
+/* Back button + row */
+.form-btns-row{
+  display:flex;gap:12px;align-items:center;
+}
+.form-btn-back{
+  font-family:var(--sans);font-size:12px;font-weight:400;
+  letter-spacing:0.08em;text-transform:uppercase;
+  color:var(--dim);background:transparent;
+  border:1px solid rgba(242,237,227,0.12);
+  padding:18px 24px;border-radius:var(--radius);
+  cursor:pointer;transition:border-color 0.2s,color 0.2s;
+  white-space:nowrap;flex-shrink:0;
+}
+.form-btn-back:hover{border-color:var(--gold-border);color:var(--white)}
+
+@media(max-width:768px){
+  .reg-step-line{width:40px}
+  .reg-step-label{font-size:9px}
+  .form-btns-row{flex-direction:column}
+  .form-btn-back{width:100%}
+}
+
+/* ─── CHAT WIDGET ─── */
+.chat-btn{
+  position:fixed;bottom:28px;right:28px;z-index:350;
+  width:58px;height:58px;border-radius:50%;
+  background:var(--gold);border:none;cursor:pointer;
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 4px 24px rgba(201,168,76,0.35);
+  transition:transform 0.2s,background 0.2s;
+}
+.chat-btn:hover{background:var(--gold2);transform:scale(1.08)}
+.chat-btn .chat-badge{
+  position:absolute;top:-3px;right:-3px;
+  width:16px;height:16px;border-radius:50%;
+  background:var(--error);border:2px solid var(--black);
+  font-size:9px;font-weight:700;color:#fff;
+  display:flex;align-items:center;justify-content:center;
+  animation:pulseBadge 2s infinite;
+}
+@keyframes pulseBadge{0%,100%{transform:scale(1)}50%{transform:scale(1.2)}}
+.chat-window{
+  position:fixed;bottom:100px;right:28px;z-index:350;
+  width:360px;max-height:580px;
+  background:var(--navy2);border:1px solid var(--gold-border);
+  border-radius:8px;display:flex;flex-direction:column;
+  box-shadow:0 8px 40px rgba(0,0,0,0.5);
+  transform:scale(0.92) translateY(12px);opacity:0;pointer-events:none;
+  transition:transform 0.25s ease,opacity 0.25s ease;
+  transform-origin:bottom right;
+}
+.chat-window.open{transform:scale(1) translateY(0);opacity:1;pointer-events:all}
+.chat-header{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:16px 18px;
+  border-bottom:1px solid rgba(242,237,227,0.07);flex-shrink:0;
+}
+.chat-header-left{display:flex;align-items:center;gap:10px}
+.chat-avatar{
+  width:34px;height:34px;border-radius:50%;
+  background:var(--gold);display:flex;align-items:center;justify-content:center;
+  font-family:var(--serif);font-size:14px;font-weight:700;color:var(--navy);flex-shrink:0;
+}
+.chat-header-name{font-size:13px;font-weight:600;color:var(--white)}
+.chat-header-status{font-size:11px;font-weight:300;color:var(--success);display:flex;align-items:center;gap:5px}
+.chat-status-dot{width:6px;height:6px;border-radius:50%;background:var(--success)}
+.chat-close{background:none;border:none;cursor:pointer;color:var(--dim);padding:4px;transition:color 0.2s}
+.chat-close:hover{color:var(--white)}
+.chat-messages{
+  flex:1;overflow-y:auto;padding:16px;
+  display:flex;flex-direction:column;gap:10px;
+  scroll-behavior:smooth;
+}
+.chat-messages::-webkit-scrollbar{width:3px}
+.chat-messages::-webkit-scrollbar-thumb{background:var(--gold-border);border-radius:2px}
+.chat-msg{display:flex;gap:8px;align-items:flex-end;max-width:90%}
+.chat-msg.user{align-self:flex-end;flex-direction:row-reverse}
+.chat-msg-avatar{
+  width:26px;height:26px;border-radius:50%;flex-shrink:0;
+  background:var(--gold);display:flex;align-items:center;justify-content:center;
+  font-family:var(--serif);font-size:11px;font-weight:700;color:var(--navy);
+}
+.chat-msg.user .chat-msg-avatar{background:rgba(242,237,227,0.12);font-size:13px}
+.chat-bubble{
+  padding:10px 14px;border-radius:14px;
+  font-size:13px;font-weight:300;line-height:1.55;color:var(--white);
+  background:var(--navy3);border:1px solid rgba(242,237,227,0.06);
+  border-bottom-left-radius:4px;
+}
+.chat-msg.user .chat-bubble{
+  background:var(--gold);color:var(--navy);border:none;
+  border-bottom-right-radius:4px;border-bottom-left-radius:14px;
+  font-weight:400;
+}
+.chat-typing{display:flex;gap:4px;padding:10px 14px;align-items:center}
+.chat-typing span{
+  width:6px;height:6px;border-radius:50%;background:var(--dim);
+  animation:typingDot 1.2s infinite;
+}
+.chat-typing span:nth-child(2){animation-delay:0.2s}
+.chat-typing span:nth-child(3){animation-delay:0.4s}
+@keyframes typingDot{0%,60%,100%{transform:translateY(0);opacity:0.4}30%{transform:translateY(-4px);opacity:1}}
+.chat-suggestions{
+  display:flex;flex-wrap:wrap;gap:6px;padding:0 16px 12px;flex-shrink:0;
+}
+.chat-suggestion{
+  font-size:11px;font-weight:400;color:var(--gold);
+  border:1px solid var(--gold-border);border-radius:20px;
+  padding:5px 12px;cursor:pointer;background:transparent;
+  transition:background 0.15s,color 0.15s;white-space:nowrap;
+}
+.chat-suggestion:hover{background:var(--gold-faint)}
+.chat-input-row{
+  display:flex;gap:8px;padding:12px 16px;
+  border-top:1px solid rgba(242,237,227,0.07);flex-shrink:0;
+}
+.chat-input{
+  flex:1;background:rgba(242,237,227,0.05);
+  border:1px solid rgba(242,237,227,0.1);border-radius:20px;
+  padding:9px 14px;font-family:var(--sans);font-size:13px;
+  color:var(--white);outline:none;resize:none;
+  transition:border-color 0.2s;
+}
+.chat-input:focus{border-color:var(--gold-border)}
+.chat-input::placeholder{color:rgba(242,237,227,0.25)}
+.chat-send{
+  width:36px;height:36px;border-radius:50%;
+  background:var(--gold);border:none;cursor:pointer;
+  display:flex;align-items:center;justify-content:center;
+  flex-shrink:0;transition:background 0.15s,transform 0.15s;
+}
+.chat-send:hover{background:var(--gold2);transform:scale(1.05)}
+.chat-send:disabled{opacity:0.4;cursor:not-allowed;transform:none}
+@media(max-width:480px){
+  .chat-window{width:calc(100vw - 32px);right:16px;bottom:90px}
+  .chat-btn{bottom:20px;right:20px}
+}
+</style>
+</head>
+<body>
+
+<!-- NAVEGACIÓN -->
+<nav class="main-nav" id="mainNav" role="navigation" aria-label="Navegación principal">
+  <a href="#hero" class="nav-logo" aria-label="ViaSeguro.EC — Inicio">Via<span class="dot">Seguro</span><span class="ext">.EC</span></a>
+  <ul class="nav-center">
+    <li><a href="#quienes">Nosotros</a></li>
+    <li><a href="#como">Cómo funciona</a></li>
+    <li><a href="#seguridad">Seguridad</a></li>
+    <li><a href="#rutas">Rutas</a></li>
+    <li><a href="#conductores">Conductores</a></li>
+    <li><a href="#faq">Preguntas</a></li>
+  </ul>
+  <div class="nav-right">
+    <a href="#registro-conductor" class="nav-btn-ghost">Soy conductor</a>
+    <button class="nav-btn-solid" onclick="openLoginModal('pasajero')" style="cursor:pointer;font-family:var(--sans)">Ingresar</button>
+  </div>
+  <button class="burger" id="burgerBtn" onclick="toggleNav()" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobNav">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mob-nav" id="mobNav" aria-label="Menú móvil">
+  <a href="#quienes" onclick="closeMobNav()">Nosotros</a>
+  <a href="#como" onclick="closeMobNav()">Cómo funciona</a>
+  <a href="#seguridad" onclick="closeMobNav()">Seguridad</a>
+  <a href="#rutas" onclick="closeMobNav()">Rutas</a>
+  <a href="#conductores" onclick="closeMobNav()">Para conductores</a>
+  <a href="#faq" onclick="closeMobNav()">Preguntas frecuentes</a>
+  <div class="mob-divider"></div>
+  <a href="#registro-conductor" class="mob-nav-ghost" onclick="closeMobNav()" style="color:var(--white);border-bottom:1px solid rgba(242,237,227,0.04)">Registrarme como conductor</a>
+  <a href="#registro-pasajero" class="mob-cta" onclick="closeMobNav()">Registrarme como pasajero</a>
+</div>
+
+<main>
+
+<!-- HERO -->
+<section id="hero" aria-label="Inicio">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="hero-grid" aria-hidden="true"></div>
+  <div class="hero-top-line" aria-hidden="true"></div>
+
+  <div class="hero-inner">
+    <div class="hero-badge" aria-hidden="true">Ecuador · Transporte VIP Interprovincial</div>
+
+    <h1 class="hero-h1">
+      Via<span class="gold">Seguro</span>
+      <em class="ec">.EC</em>
+    </h1>
+
+    <p class="hero-slogan">
+      "Sabe quién lo lleva. Sabe a dónde va."
+    </p>
+
+    <div class="hero-dual" role="group" aria-label="Seleccione su perfil">
+      <a href="#registro-pasajero" class="hero-choice">
+        <div class="hero-choice-label">Para quienes viajan</div>
+        <div class="hero-choice-title">Soy pasajero</div>
+        <div class="hero-choice-sub">Reserve su asiento ahora</div>
+      </a>
+      <div class="hero-divider" aria-hidden="true"><span>o</span></div>
+      <a href="#registro-conductor" class="hero-choice">
+        <div class="hero-choice-label">Genere ingresos</div>
+        <div class="hero-choice-title">Soy conductor</div>
+        <div class="hero-choice-sub">Regístrese como conductor</div>
+      </a>
+    </div>
+
+    <div class="hero-trust" aria-label="Características principales">
+      <div class="trust-item"><div class="trust-dot" aria-hidden="true"></div>Conductores verificados</div>
+      <div class="trust-item"><div class="trust-dot" aria-hidden="true"></div>GPS en tiempo real</div>
+      <div class="trust-item"><div class="trust-dot" aria-hidden="true"></div>Pago desde la app</div>
+      <div class="trust-item"><div class="trust-dot" aria-hidden="true"></div>Botón de pánico integrado</div>
+    </div>
+  </div>
+
+  <div class="hero-scroll" aria-hidden="true">
+    <span>Descubra más</span>
+    <div class="scroll-bar"></div>
+  </div>
+</section>
+
+<!-- QUIÉNES SOMOS -->
+<section id="quienes">
+  <div class="inner">
+    <div class="eyebrow rev">Quiénes somos</div>
+    <h2 class="sh rev rev-d1">Viajar seguro<br/>no debería ser<br/>un lujo.</h2>
+    <div class="quienes-wrap">
+      <div class="rev rev-d2">
+        <p>En Ecuador, viajar entre ciudades siempre fue una apuesta. No se sabía quién manejaba, en qué condiciones estaba el vehículo ni si alguien podría localizar al pasajero si algo salía mal.</p>
+        <p>ViaSeguro.EC cambia eso. Conectamos pasajeros con conductores independientes verificados — personas reales, con documentos revisados, con GPS rastreable, con historial visible.</p>
+        <p>No somos una empresa de transporte. Somos la infraestructura que hace posible que un viaje interprovincial sea, por primera vez, verdaderamente confiable.</p>
+      </div>
+      <div class="rev rev-d3">
+        <div class="q-item">
+          <div class="q-item-t">Cero conductores anónimos</div>
+          <div class="q-item-d">Cédula, licencia y matrícula verificados antes de activar cada cuenta. Sin excepciones.</div>
+        </div>
+        <div class="q-item">
+          <div class="q-item-t">Todo coordinado desde la app</div>
+          <div class="q-item-d">Reservas, pagos, notificaciones y rastreo en tiempo real — sin llamadas, sin intermediarios.</div>
+        </div>
+        <div class="q-item">
+          <div class="q-item-t">Transparencia total en cada viaje</div>
+          <div class="q-item-d">Sabe quién maneja, en qué vehículo, por qué ruta y a qué velocidad. En tiempo real.</div>
+        </div>
+        <div class="q-item">
+          <div class="q-item-t">Construido para Ecuador</div>
+          <div class="q-item-d">Pasarelas de pago locales, rutas interprovinciales reales y un sistema pensado para cómo se viaja aquí.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CÓMO FUNCIONA -->
+<section id="como">
+  <div class="inner">
+    <div class="eyebrow rev">Cómo funciona</div>
+    <h2 class="sh rev rev-d1">Simple desde<br/>el primer viaje.</h2>
+    <div class="como-tabs rev rev-d2" role="tablist" aria-label="Seleccione su perfil">
+      <div class="como-tab active" role="tab" aria-selected="true" aria-controls="tab-pasajero" tabindex="0" onclick="switchTab('pasajero')" onkeydown="if(event.key==='Enter')switchTab('pasajero')">Soy pasajero</div>
+      <div class="como-tab" role="tab" aria-selected="false" aria-controls="tab-conductor" tabindex="0" onclick="switchTab('conductor')" onkeydown="if(event.key==='Enter')switchTab('conductor')">Soy conductor</div>
+    </div>
+    <div class="como-steps-wrap active" id="tab-pasajero" role="tabpanel">
+      <div class="como-step rev rev-d1">
+        <div class="como-step-num" aria-hidden="true">01</div>
+        <div class="como-step-t">Cree su cuenta</div>
+        <div class="como-step-d">Regístrese con su cédula de identidad. En minutos estará listo para reservar su primer viaje.</div>
+        <div class="como-step-arrow" aria-hidden="true"></div>
+      </div>
+      <div class="como-step rev rev-d2">
+        <div class="como-step-num" aria-hidden="true">02</div>
+        <div class="como-step-t">Elija su viaje</div>
+        <div class="como-step-d">Seleccione la ciudad de destino, la fecha y la hora. Elija un asiento o reserve el vehículo completo.</div>
+        <div class="como-step-arrow" aria-hidden="true"></div>
+      </div>
+      <div class="como-step rev rev-d3">
+        <div class="como-step-num" aria-hidden="true">03</div>
+        <div class="como-step-t">Pague y confirme</div>
+        <div class="como-step-d">Pague desde la app con tarjeta o transferencia. Recibirá confirmación al instante con los datos del conductor.</div>
+        <div class="como-step-arrow" aria-hidden="true"></div>
+      </div>
+      <div class="como-step rev rev-d4">
+        <div class="como-step-num" aria-hidden="true">04</div>
+        <div class="como-step-t">Viaje tranquilo</div>
+        <div class="como-step-d">Escanee el QR al subir, siga el recorrido en tiempo real y llegue a destino con todo registrado.</div>
+      </div>
+    </div>
+    <div class="como-steps-wrap" id="tab-conductor" role="tabpanel">
+      <div class="como-step rev rev-d1">
+        <div class="como-step-num" aria-hidden="true">01</div>
+        <div class="como-step-t">Registre sus documentos</div>
+        <div class="como-step-d">Cédula, licencia y matrícula. El equipo de ViaSeguro.EC los verifica manualmente antes de activar su cuenta.</div>
+        <div class="como-step-arrow" aria-hidden="true"></div>
+      </div>
+      <div class="como-step rev rev-d2">
+        <div class="como-step-num" aria-hidden="true">02</div>
+        <div class="como-step-t">Active su disponibilidad</div>
+        <div class="como-step-d">Defina cuándo quiere manejar, qué ruta realiza y cuántos asientos ofrece. Usted controla todo.</div>
+        <div class="como-step-arrow" aria-hidden="true"></div>
+      </div>
+      <div class="como-step rev rev-d3">
+        <div class="como-step-num" aria-hidden="true">03</div>
+        <div class="como-step-t">Acepte viajes</div>
+        <div class="como-step-d">La app muestra los pasajeros disponibles en su ruta. Acepte o rechace — sin presión, sin obligación.</div>
+        <div class="como-step-arrow" aria-hidden="true"></div>
+      </div>
+      <div class="como-step rev rev-d4">
+        <div class="como-step-num" aria-hidden="true">04</div>
+        <div class="como-step-t">Reciba su pago</div>
+        <div class="como-step-d">Cada semana recibirá sus ganancias de forma automática. Sin trámites, sin cobros manuales, sin demoras.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SEGURIDAD -->
+<section id="seguridad">
+  <div class="inner">
+    <div class="seg-header">
+      <div>
+        <div class="eyebrow rev">Seguridad</div>
+        <h2 class="sh rev rev-d1">Su seguridad<br/>no es opcional.</h2>
+        <p class="sp rev rev-d2" style="margin-top:14px">Cada decisión de diseño en ViaSeguro.EC existe por una sola razón: que nadie viaje sin respaldo en ningún momento.</p>
+      </div>
+      <div class="seg-pull rev rev-d2">
+        <div class="seg-pull-big">Verificación manual de cada conductor antes de poder operar.</div>
+        <div class="seg-pull-sm">Cédula, licencia y matrícula. Revisados uno a uno, sin automatización, sin atajos.</div>
+      </div>
+    </div>
+    <div class="seg-grid">
+      <div class="seg-card rev rev-d1">
+        <div class="seg-card-tag">Al registrarse</div>
+        <div class="seg-card-t">Documentación verificada</div>
+        <div class="seg-card-d">Ningún conductor puede operar sin pasar por la revisión manual completa. No hay excepciones ni atajos.</div>
+      </div>
+      <div class="seg-card rev rev-d2">
+        <div class="seg-card-tag">Al abordar</div>
+        <div class="seg-card-t">QR único por viaje</div>
+        <div class="seg-card-d">Cada viaje genera un código QR irrepetible. El pasajero lo escanea al subir para confirmar que el conductor es quien dice ser.</div>
+      </div>
+      <div class="seg-card rev rev-d3">
+        <div class="seg-card-tag">Durante el trayecto</div>
+        <div class="seg-card-t">GPS en tiempo real</div>
+        <div class="seg-card-d">El pasajero sigue la ruta en vivo desde su celular. Puede compartirla con familia o amigos en cualquier momento.</div>
+      </div>
+      <div class="seg-card rev rev-d1">
+        <div class="seg-card-tag">Control automático</div>
+        <div class="seg-card-t">Alertas de velocidad</div>
+        <div class="seg-card-d">Si el conductor supera el límite permitido, el sistema lo registra automáticamente. Historial completo de cada viaje.</div>
+      </div>
+      <div class="seg-card rev rev-d2">
+        <div class="seg-card-tag">Emergencias</div>
+        <div class="seg-card-t">Botón de pánico</div>
+        <div class="seg-card-d">Disponible para pasajero y conductor. Al activarse, registra la posición exacta, la hora y los datos del viaje en tiempo real.</div>
+      </div>
+      <div class="seg-card rev rev-d3">
+        <div class="seg-card-tag">Sistema de reputación</div>
+        <div class="seg-card-t">Calificaciones mutuas</div>
+        <div class="seg-card-d">Al finalizar cada viaje, ambas partes se califican. Un conductor con mala calificación es suspendido automáticamente.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RUTAS -->
+<section id="rutas">
+  <div class="inner">
+    <div class="eyebrow rev">Red de rutas</div>
+    <h2 class="sh rev rev-d1">De ciudad<br/>en ciudad.</h2>
+    <div class="rutas-wrap">
+      <div class="rev rev-d2">
+        <p class="rutas-p">Cinco ciudades conectadas entre sí en ambas direcciones, más traslados al Aeropuerto Internacional Tababela.</p>
+        <p class="rutas-p">El sistema gestiona automáticamente los tramos intermedios. Si alguien baja en Latacunga, ese asiento queda disponible desde allí — sin que el conductor tenga que hacer nada.</p>
+        <p class="rutas-p">Y cuando el conductor termina su ruta, la app le ofrece pasajeros de regreso. Nadie vuelve vacío.</p>
+        <div class="rutas-callout">
+          <p>Todas las ciudades conectadas entre sí, en ambas direcciones, siempre.</p>
+        </div>
+      </div>
+      <nav aria-label="Ciudades de la red" class="rev rev-d3">
+        <div class="rutas-list">
+          <div class="ruta-row"><span class="ruta-name">Ambato</span><span class="ruta-tag">Hub central</span></div>
+          <div class="ruta-row"><span class="ruta-name">Quito</span><span class="ruta-tag">Capital</span></div>
+          <div class="ruta-row"><span class="ruta-name">Riobamba</span><span class="ruta-tag">Sierra central</span></div>
+          <div class="ruta-row"><span class="ruta-name">Latacunga</span><span class="ruta-tag">Paso intermedio</span></div>
+          <div class="ruta-row"><span class="ruta-name">Baños</span><span class="ruta-tag">Destino turístico</span></div>
+          <div class="ruta-row"><span class="ruta-name">Aeropuerto Tababela</span><span class="ruta-tag">Internacional</span></div>
+        </div>
+      </nav>
+    </div>
+  </div>
+</section>
+
+<!-- CONDUCTORES -->
+<section id="conductores">
+  <div class="inner">
+    <div class="eyebrow rev">Para conductores</div>
+    <h2 class="sh rev rev-d1">Maneje cuando quiera.<br/>Gane en sus términos.</h2>
+    <div class="conductores-wrap">
+      <div class="cond-left rev rev-d2">
+        <p>Si ya realiza rutas interprovinciales, ViaSeguro.EC convierte lo que ya hace en ingresos organizados, seguros y sin intermediarios.</p>
+        <p>No trabaja para la plataforma. La plataforma trabaja para usted. Usted decide cuándo, cuánto y cómo.</p>
+        <a href="#registro-conductor" class="btn-gold" style="margin-top:12px">Registrarme como conductor</a>
+      </div>
+      <div class="rev rev-d3">
+        <div class="cond-benefits">
+          <div class="cond-b">
+            <span class="cond-b-num">01</span>
+            <div>
+              <div class="cond-b-t">Usted pone los horarios</div>
+              <div class="cond-b-d">No hay turnos fijos ni obligaciones. Active la app cuando quiera manejar y ciérrela cuando termine.</div>
+            </div>
+          </div>
+          <div class="cond-b">
+            <span class="cond-b-num">02</span>
+            <div>
+              <div class="cond-b-t">Nunca regresa vacío</div>
+              <div class="cond-b-d">La app le ofrece pasajeros de regreso automáticamente. Maximice sus ingresos por cada viaje sin tener que buscarlos.</div>
+            </div>
+          </div>
+          <div class="cond-b">
+            <span class="cond-b-num">03</span>
+            <div>
+              <div class="cond-b-t">Pago automático cada semana</div>
+              <div class="cond-b-d">Sin cobros manuales, sin esperas. Sus ganancias llegan a su cuenta todos los viernes de forma automática.</div>
+            </div>
+          </div>
+          <div class="cond-b">
+            <span class="cond-b-num">04</span>
+            <div>
+              <div class="cond-b-t">Control total desde la app</div>
+              <div class="cond-b-d">Vea sus pasajeros organizados por tramo, acepte o rechace viajes y gestione su reputación con calificaciones reales.</div>
+            </div>
+          </div>
+          <div class="cond-b">
+            <span class="cond-b-num">05</span>
+            <div>
+              <div class="cond-b-t">Protección en cada viaje</div>
+              <div class="cond-b-d">Botón de pánico, GPS activo e historial completo de cada viaje. No estará solo en la ruta.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PAGOS -->
+<section id="pagos">
+  <div class="inner">
+    <div class="eyebrow rev">Pagos</div>
+    <h2 class="sh rev rev-d1">Rápido, seguro<br/>y sin complicaciones.</h2>
+    <div class="pagos-wrap">
+      <div class="pagos-left rev rev-d2">
+        <p>Pague su viaje desde la app con tarjeta o transferencia bancaria — o en efectivo si lo prefiere. Sin intermediarios, sin pagos por mensajería, sin incertidumbre.</p>
+        <p>Todo queda registrado. El conductor recibe su pago automáticamente cada semana. La plataforma descuenta su comisión sin intervención manual.</p>
+        <div class="pagos-methods">
+          <div class="p-method"><span class="p-method-n">Tarjeta de crédito o débito</span><span class="p-method-s">Disponible</span></div>
+          <div class="p-method"><span class="p-method-n">Transferencia bancaria</span><span class="p-method-s">Disponible</span></div>
+          <div class="p-method"><span class="p-method-n">Efectivo</span><span class="p-method-s">Disponible</span></div>
+        </div>
+      </div>
+      <div class="rev rev-d3">
+        <div class="pagos-platforms">
+          <div class="platform-row"><span class="platform-n">PayPhone</span><span class="platform-t">Pasarela principal</span></div>
+          <div class="platform-row"><span class="platform-n">Kushki</span><span class="platform-t">Alternativa</span></div>
+        </div>
+        <p class="pagos-note">Ambas pasarelas operan en Ecuador con integración nativa a la plataforma. Sus datos de pago siempre protegidos.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="inner">
+    <div class="faq-wrap">
+      <div class="rev">
+        <div class="eyebrow">Preguntas frecuentes</div>
+        <h2 class="sh rev-d1" style="margin-top:4px">Todo lo que<br/>necesita saber.</h2>
+        <p style="margin-top:20px;font-size:15px;font-weight:300;color:var(--dim2);line-height:1.9">Si tiene alguna duda adicional, contáctenos directamente. Respondemos con rapidez.</p>
+      </div>
+      <div class="faq-list rev rev-d2">
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)" role="button" tabindex="0" aria-expanded="false" onkeydown="if(event.key==='Enter')toggleFaq(this)">
+            <span class="faq-q-text">¿Cómo sé que el conductor es de confianza?</span>
+            <div class="faq-icon" aria-hidden="true"></div>
+          </div>
+          <div class="faq-a">Cada conductor pasa por una verificación manual antes de poder operar — cédula de identidad, licencia y matrícula del vehículo. Si un documento está vencido o no pasa la revisión, el conductor no se activa. Además, puede ver su historial de calificaciones antes de confirmar el viaje.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)" role="button" tabindex="0" aria-expanded="false" onkeydown="if(event.key==='Enter')toggleFaq(this)">
+            <span class="faq-q-text">¿Qué pasa si necesito cancelar mi viaje?</span>
+            <div class="faq-icon" aria-hidden="true"></div>
+          </div>
+          <div class="faq-a">Puede cancelar desde la app. Las condiciones de reembolso dependen del tiempo de anticipación — mientras más temprano cancele, mayor será la devolución. Los detalles exactos están en los términos y condiciones de cada reserva.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)" role="button" tabindex="0" aria-expanded="false" onkeydown="if(event.key==='Enter')toggleFaq(this)">
+            <span class="faq-q-text">¿Puedo reservar un viaje para otra persona?</span>
+            <div class="faq-icon" aria-hidden="true"></div>
+          </div>
+          <div class="faq-a">Sí. Puede gestionar la reserva desde su cuenta para otra persona. Al abordar, el pasajero escanea el QR del viaje — el código es por viaje, no por cuenta de usuario.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)" role="button" tabindex="0" aria-expanded="false" onkeydown="if(event.key==='Enter')toggleFaq(this)">
+            <span class="faq-q-text">¿Qué tipos de viaje puedo reservar?</span>
+            <div class="faq-icon" aria-hidden="true"></div>
+          </div>
+          <div class="faq-a">Hay tres modalidades: asiento individual en un viaje compartido, vehículo completo con descuento (ideal para grupos o familias) y traslado sin horario fijo al Aeropuerto Tababela. Cada una tiene precio y condiciones distintas.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)" role="button" tabindex="0" aria-expanded="false" onkeydown="if(event.key==='Enter')toggleFaq(this)">
+            <span class="faq-q-text">¿Cuánto cobra la plataforma por cada viaje?</span>
+            <div class="faq-icon" aria-hidden="true"></div>
+          </div>
+          <div class="faq-a">ViaSeguro.EC aplica una comisión de entre 12 y 15% sobre cada viaje, dependiendo de la modalidad. El porcentaje exacto es visible antes de aceptar cualquier viaje. No hay costos ocultos ni cargos adicionales.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)" role="button" tabindex="0" aria-expanded="false" onkeydown="if(event.key==='Enter')toggleFaq(this)">
+            <span class="faq-q-text">¿Qué hago si tengo una emergencia durante el viaje?</span>
+            <div class="faq-icon" aria-hidden="true"></div>
+          </div>
+          <div class="faq-a">La app tiene un botón de pánico disponible para pasajeros y conductores. Al activarlo, registra la posición exacta, la hora, los datos del viaje y los participantes. El historial completo queda guardado de forma permanente.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FORMULARIO PASAJERO -->
+<section id="registro-pasajero">
+  <div class="form-section-inner">
+
+    <!-- PROGRESS BAR -->
+    <div class="reg-progress rev">
+      <div class="reg-step active" id="step-indicator-1">
+        <div class="reg-step-num">1</div>
+        <div class="reg-step-label">Cuenta</div>
+      </div>
+      <div class="reg-step-line"></div>
+      <div class="reg-step" id="step-indicator-2">
+        <div class="reg-step-num">2</div>
+        <div class="reg-step-label">Identidad</div>
+      </div>
+      <div class="reg-step-line"></div>
+      <div class="reg-step" id="step-indicator-3">
+        <div class="reg-step-num">3</div>
+        <div class="reg-step-label">Primer viaje</div>
+      </div>
+    </div>
+
+    <!-- STEP 1 — CUENTA -->
+    <div class="reg-panel active" id="panel-1">
+      <div class="eyebrow rev" style="justify-content:center">Cree su cuenta</div>
+      <h2 class="sh rev rev-d1" style="text-align:center">Regístrese como<br/>pasajero.</h2>
+      <p class="rev rev-d2" style="text-align:center;font-size:15px;font-weight:300;color:var(--dim2);line-height:1.8;margin-top:8px;max-width:520px;margin-left:auto;margin-right:auto">
+        Su cuenta es su identidad en la plataforma. Conductores y otros pasajeros lo identifican por ella.
+      </p>
+
+      <div class="form-card rev rev-d2">
+        <form id="formStep1" novalidate>
+          <div class="form-grid">
+
+            <div class="form-section-title" style="border-top:none;margin-top:0;padding-top:0">Datos personales</div>
+
+            <!-- Foto de perfil -->
+            <div class="form-group full">
+              <label class="form-label">Foto de perfil *</label>
+              <div class="photo-upload-area" id="photoArea" onclick="document.getElementById('p-foto').click()">
+                <div class="photo-preview" id="photoPreview">
+                  <div class="photo-placeholder">
+                    <div class="photo-placeholder-icon">
+                      <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                        <circle cx="16" cy="12" r="5" stroke="currentColor" stroke-width="1.5"/>
+                        <path d="M4 26c0-6.627 5.373-10 12-10s12 3.373 12 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                      </svg>
+                    </div>
+                    <div class="photo-placeholder-text">Subir foto</div>
+                    <div class="photo-placeholder-hint">JPG o PNG · Máx. 5MB</div>
+                  </div>
+                </div>
+                <input type="file" id="p-foto" name="foto" accept="image/jpeg,image/png,image/webp" style="display:none" required/>
+              </div>
+              <span class="form-hint">Use una foto reciente, de frente, con buena iluminación. Sin gafas de sol ni gorras.</span>
+              <span class="form-error" id="foto-error">Debe subir una foto de perfil</span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="p-nombre">Nombre *</label>
+              <input class="form-input" type="text" id="p-nombre" name="nombre" placeholder="Su nombre" autocomplete="given-name" required minlength="2"/>
+              <span class="form-error">Ingrese su nombre (mínimo 2 caracteres)</span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="p-apellido">Apellido *</label>
+              <input class="form-input" type="text" id="p-apellido" name="apellido" placeholder="Su apellido" autocomplete="family-name" required minlength="2"/>
+              <span class="form-error">Ingrese su apellido (mínimo 2 caracteres)</span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="p-nacimiento">Fecha de nacimiento *</label>
+              <input class="form-input" type="date" id="p-nacimiento" name="nacimiento" autocomplete="bday" required/>
+              <span class="form-hint">Debe ser mayor de 18 años</span>
+              <span class="form-error">Debe ser mayor de 18 años para registrarse</span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="p-genero">Género *</label>
+              <select class="form-select" id="p-genero" name="genero" required>
+                <option value="">Seleccione</option>
+                <option value="masculino">Masculino</option>
+                <option value="femenino">Femenino</option>
+                <option value="otro">Prefiero no indicar</option>
+              </select>
+              <span class="form-error">Seleccione una opción</span>
+            </div>
+
+            <div class="form-section-title">Datos de contacto</div>
+
+            <div class="form-group">
+              <label class="form-label" for="p-telefono">Teléfono celular *</label>
+              <input class="form-input" type="tel" id="p-telefono" name="telefono" placeholder="09XXXXXXXX" maxlength="10" inputmode="numeric" pattern="09[0-9]{8}" autocomplete="tel" required/>
+              <span class="form-hint">Se usará para verificar su cuenta por SMS</span>
+              <span class="form-error">Ingrese un número celular ecuatoriano válido (09XXXXXXXX)</span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="p-email">Correo electrónico *</label>
+              <input class="form-input" type="email" id="p-email" name="email" placeholder="correo@ejemplo.com" autocomplete="email" required/>
+              <span class="form-error">Ingrese un correo electrónico válido</span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="p-password">Contraseña *</label>
+              <div class="password-wrap">
+                <input class="form-input" type="password" id="p-password" name="password" placeholder="Mínimo 8 caracteres" minlength="8" required autocomplete="new-password"/>
+                <button type="button" class="password-toggle" onclick="togglePassword('p-password','p-pwd-icon')" aria-label="Mostrar contraseña">
+                  <svg id="p-pwd-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+              <div class="password-strength" id="pwd-strength">
+                <div class="pwd-bar" id="pwd-bar"></div>
+              </div>
+              <span class="form-hint" id="pwd-hint">Mínimo 8 caracteres, incluya números y letras</span>
+              <span class="form-error">La contraseña debe tener al menos 8 caracteres</span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="p-password2">Confirmar contraseña *</label>
+              <div class="password-wrap">
+                <input class="form-input" type="password" id="p-password2" name="password2" placeholder="Repita su contraseña" required autocomplete="new-password"/>
+                <button type="button" class="password-toggle" onclick="togglePassword('p-password2','p-pwd2-icon')" aria-label="Mostrar contraseña">
+                  <svg id="p-pwd2-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+              <span class="form-error">Las contraseñas no coinciden</span>
+            </div>
+
+            <div class="form-group full">
+              <label class="form-label" for="p-ciudad">Ciudad de residencia *</label>
+              <select class="form-select" id="p-ciudad" name="ciudad" required>
+                <option value="">Seleccione su ciudad</option>
+                <option value="ambato">Ambato</option>
+                <option value="quito">Quito</option>
+                <option value="riobamba">Riobamba</option>
+                <option value="latacunga">Latacunga</option>
+                <option value="banos">Baños</option>
+                <option value="guaranda">Guaranda</option>
+                <option value="puyo">Puyo</option>
+                <option value="otra">Otra ciudad</option>
+              </select>
+              <span class="form-error">Seleccione su ciudad de residencia</span>
+            </div>
+
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" id="p-terminos" name="terminos" required/>
+              <label class="form-check-label" for="p-terminos">
+                He leído y acepto los <a href="#legal">Términos y Condiciones</a> y la Política de Privacidad de ViaSeguro.EC.
+              </label>
+            </div>
+            <div class="form-error" id="p-terminos-error" style="grid-column:1/-1;display:none">Debe aceptar los términos para continuar</div>
+
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" id="p-mayor" name="mayor" required/>
+              <label class="form-check-label" for="p-mayor">
+                Confirmo que soy mayor de 18 años y que la información proporcionada es verídica.
+              </label>
+            </div>
+            <div class="form-error" id="p-mayor-error" style="grid-column:1/-1;display:none">Debe confirmar que es mayor de 18 años</div>
+
+            <button type="submit" class="form-submit">Continuar a verificación de identidad</button>
+
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- STEP 2 — IDENTIDAD -->
+    <div class="reg-panel" id="panel-2">
+      <div class="eyebrow" style="justify-content:center">Verificación de identidad</div>
+      <h2 class="sh" style="text-align:center;margin-top:8px">Confirme quién<br/>es usted.</h2>
+      <p style="text-align:center;font-size:15px;font-weight:300;color:var(--dim2);line-height:1.8;margin-top:8px;max-width:520px;margin-left:auto;margin-right:auto">
+        La verificación de identidad protege a todos los usuarios. Sus datos se almacenan de forma segura y cifrada.
+      </p>
+
+      <div class="form-card">
+        <form id="formStep2" novalidate>
+          <div class="form-grid">
+
+            <div class="form-section-title" style="border-top:none;margin-top:0;padding-top:0">Cédula de identidad</div>
+
+            <div class="form-group">
+              <label class="form-label" for="p-cedula">Número de cédula *</label>
+              <input class="form-input" type="text" id="p-cedula" name="cedula" placeholder="0000000000" maxlength="10" inputmode="numeric" pattern="[0-9]{10}" required/>
+              <span class="form-hint">10 dígitos — sin puntos ni guiones</span>
+              <span class="form-error">Ingrese una cédula ecuatoriana válida (10 dígitos)</span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="p-cedula-exp">Fecha de expedición *</label>
+              <input class="form-input" type="date" id="p-cedula-exp" name="cedula_exp" required/>
+              <span class="form-hint">Fecha que aparece en su cédula</span>
+              <span class="form-error">Ingrese la fecha de expedición de su cédula</span>
+            </div>
+
+            <!-- Foto frontal cédula -->
+            <div class="form-group full">
+              <label class="form-label">Foto frontal de la cédula *</label>
+              <div class="doc-upload-area" id="docFrontalArea" onclick="document.getElementById('p-cedula-frontal').click()">
+                <div class="doc-preview-inner" id="docFrontalPreview">
+                  <div class="doc-upload-icon">
+                    <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                      <rect x="2" y="5" width="24" height="18" rx="2" stroke="currentColor" stroke-width="1.5"/>
+                      <circle cx="9" cy="13" r="3" stroke="currentColor" stroke-width="1.2"/>
+                      <path d="M15 11h6M15 15h4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+                    </svg>
+                  </div>
+                  <div class="doc-upload-text">Subir foto frontal</div>
+                  <div class="doc-upload-hint">La parte con su foto y número de cédula</div>
+                </div>
+                <input type="file" id="p-cedula-frontal" name="cedula_frontal" accept="image/jpeg,image/png" style="display:none" required/>
+              </div>
+              <span class="form-error" id="cedula-frontal-error">Debe subir la foto frontal de su cédula</span>
+            </div>
+
+            <!-- Foto posterior cédula -->
+            <div class="form-group full">
+              <label class="form-label">Foto posterior de la cédula *</label>
+              <div class="doc-upload-area" id="docPosteriorArea" onclick="document.getElementById('p-cedula-posterior').click()">
+                <div class="doc-preview-inner" id="docPosteriorPreview">
+                  <div class="doc-upload-icon">
+                    <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                      <rect x="2" y="5" width="24" height="18" rx="2" stroke="currentColor" stroke-width="1.5"/>
+                      <path d="M6 11h16M6 15h10M6 19h8" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+                    </svg>
+                  </div>
+                  <div class="doc-upload-text">Subir foto posterior</div>
+                  <div class="doc-upload-hint">La parte con el código de barras y datos adicionales</div>
+                </div>
+                <input type="file" id="p-cedula-posterior" name="cedula_posterior" accept="image/jpeg,image/png" style="display:none" required/>
+              </div>
+              <span class="form-error" id="cedula-posterior-error">Debe subir la foto posterior de su cédula</span>
+            </div>
+
+            <div class="doc-tips full">
+              <div class="doc-tip">
+                <div class="doc-tip-icon">✓</div>
+                <span>Buena iluminación — sin sombras sobre el documento</span>
+              </div>
+              <div class="doc-tip">
+                <div class="doc-tip-icon">✓</div>
+                <span>Todos los bordes visibles — no corte ninguna esquina</span>
+              </div>
+              <div class="doc-tip">
+                <div class="doc-tip-icon">✓</div>
+                <span>Imagen nítida — sin movimiento ni desenfoque</span>
+              </div>
+              <div class="doc-tip">
+                <div class="doc-tip-icon">✗</div>
+                <span>No use cédulas vencidas, dañadas o plastificadas en mal estado</span>
+              </div>
+            </div>
+
+            <div class="form-section-title">Contacto de emergencia y referencia de pánico</div>
+
+            <div class="form-group full">
+              <div style="background:rgba(201,168,76,0.06);border:1px solid var(--gold-border);border-radius:var(--radius);padding:14px 18px;display:flex;align-items:flex-start;gap:12px;">
+                <div style="color:var(--gold);flex-shrink:0;margin-top:2px;">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg>
+                </div>
+                <p style="font-size:12px;font-weight:300;color:var(--dim2);line-height:1.65;margin:0;">
+                  Si presiona el <strong style="color:var(--gold);font-weight:500;">botón de pánico</strong> durante un viaje, esta persona recibirá automáticamente un mensaje con su ubicación exacta, los datos del conductor y el estado del viaje en tiempo real.
+                </p>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="p-emerg-nombre">Nombre completo *</label>
+              <input class="form-input" type="text" id="p-emerg-nombre" name="emerg_nombre" placeholder="Nombre completo" required minlength="3"/>
+              <span class="form-error">Ingrese el nombre del contacto de emergencia</span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="p-emerg-relacion">Relación *</label>
+              <select class="form-select" id="p-emerg-relacion" name="emerg_relacion" required>
+                <option value="">Seleccione</option>
+                <option value="padre">Padre / Madre</option>
+                <option value="conyugue">Cónyuge / Pareja</option>
+                <option value="hermano">Hermano / Hermana</option>
+                <option value="hijo">Hijo / Hija</option>
+                <option value="amigo">Amigo / Amiga</option>
+                <option value="otro">Otro familiar</option>
+              </select>
+              <span class="form-error">Seleccione la relación</span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="p-emerg-telefono">Teléfono celular *</label>
+              <input class="form-input" type="tel" id="p-emerg-telefono" name="emerg_telefono" placeholder="09XXXXXXXX" maxlength="10" inputmode="numeric" pattern="09[0-9]{8}" required/>
+              <span class="form-error">Ingrese un número celular válido (09XXXXXXXX)</span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="p-emerg-whatsapp">WhatsApp (opcional)</label>
+              <input class="form-input" type="tel" id="p-emerg-whatsapp" name="emerg_whatsapp" placeholder="09XXXXXXXX" maxlength="10" inputmode="numeric"/>
+              <span class="form-hint">Si tiene WhatsApp, el aviso llegará también por ahí</span>
+            </div>
+
+            <div class="form-group full">
+              <label class="form-label" for="p-emerg-email">Correo electrónico del contacto (opcional)</label>
+              <input class="form-input" type="email" id="p-emerg-email" name="emerg_email" placeholder="correo@ejemplo.com"/>
+              <span class="form-hint">Recibirá una copia del aviso de emergencia por correo</span>
+            </div>
+
+            <div class="form-btns-row full">
+              <button type="button" class="form-btn-back" onclick="goToPanel(1)">Volver</button>
+              <button type="submit" class="form-submit" style="flex:1">Continuar a reservar viaje</button>
+            </div>
+
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- STEP 3 — PRIMER VIAJE -->
+    <div class="reg-panel" id="panel-3">
+      <div class="eyebrow" style="justify-content:center">Reserve su viaje</div>
+      <h2 class="sh" style="text-align:center;margin-top:8px">Su cuenta está lista.<br/>Reserve ahora.</h2>
+      <p style="text-align:center;font-size:15px;font-weight:300;color:var(--dim2);line-height:1.8;margin-top:8px;max-width:520px;margin-left:auto;margin-right:auto">
+        Su perfil está creado. Complete los detalles de su primer viaje y le confirmaremos en breve.
+      </p>
+
+      <div class="form-card">
+        <form id="formStep3" novalidate>
+          <div class="form-grid">
+
+            <div class="form-section-title" style="border-top:none;margin-top:0;padding-top:0">Detalles del viaje</div>
+
+            <div class="form-group">
+              <label class="form-label" for="p-origen">Ciudad de origen *</label>
+              <select class="form-select" id="p-origen" name="origen" required>
+                <option value="">Seleccione una ciudad</option>
+                <option value="ambato">Ambato</option>
+                <option value="quito">Quito</option>
+                <option value="riobamba">Riobamba</option>
+                <option value="latacunga">Latacunga</option>
+                <option value="banos">Baños</option>
+                <option value="tababela">Aeropuerto Tababela</option>
+              </select>
+              <span class="form-error">Seleccione su ciudad de origen</span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="p-destino">Ciudad de destino *</label>
+              <select class="form-select" id="p-destino" name="destino" required>
+                <option value="">Seleccione una ciudad</option>
+                <option value="ambato">Ambato</option>
+                <option value="quito">Quito</option>
+                <option value="riobamba">Riobamba</option>
+                <option value="latacunga">Latacunga</option>
+                <option value="banos">Baños</option>
+                <option value="tababela">Aeropuerto Tababela</option>
+              </select>
+              <span class="form-error" id="p-destino-error">Seleccione su ciudad de destino</span>
+            </div>
+
+            <div class="form-group full">
+              <label class="form-label" for="p-direccion-recogida">Dirección de recogida *</label>
+              <input class="form-input" type="text" id="p-direccion-recogida" name="direccion_recogida" placeholder="Ej: Av. Cevallos y Montalvo, sector El Recreo, Ambato" required minlength="5"/>
+              <span class="form-hint">Calle, número, barrio o referencia clara. Cuanto más exacta, más puntual será la recogida.</span>
+              <span class="form-error">Ingrese la dirección donde será recogido</span>
+            </div>
+
+            <div class="form-group full">
+              <label class="form-label" for="p-direccion-destino">Dirección de destino *</label>
+              <input class="form-input" type="text" id="p-direccion-destino" name="direccion_destino" placeholder="Ej: Av. Amazonas N39-123 y Pereira, La Carolina, Quito" required minlength="5"/>
+              <span class="form-hint">Indique la dirección exacta o punto de referencia donde desea ser dejado.</span>
+              <span class="form-error">Ingrese la dirección de destino</span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="p-fecha">Fecha de viaje *</label>
+              <input class="form-input" type="date" id="p-fecha" name="fecha" required/>
+              <span class="form-error">Seleccione una fecha válida</span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="p-modalidad">Modalidad *</label>
+              <select class="form-select" id="p-modalidad" name="modalidad" required>
+                <option value="">Seleccione</option>
+                <option value="asiento">Asiento individual compartido</option>
+                <option value="vehiculo">Vehículo completo</option>
+                <option value="aeropuerto">Traslado al aeropuerto</option>
+              </select>
+              <span class="form-error">Seleccione una modalidad</span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="p-pasajeros">Número de pasajeros *</label>
+              <select class="form-select" id="p-pasajeros" name="pasajeros" required>
+                <option value="">Seleccione</option>
+                <option value="1">1 pasajero</option>
+                <option value="2">2 pasajeros</option>
+                <option value="3">3 pasajeros</option>
+                <option value="4">4 pasajeros</option>
+              </select>
+              <span class="form-error">Seleccione el número de pasajeros</span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="p-hora">Hora preferida *</label>
+              <select class="form-select" id="p-hora" name="hora" required>
+                <option value="">Seleccione</option>
+                <option value="madrugada">Madrugada (00:00 – 05:59)</option>
+                <option value="manana">Mañana (06:00 – 11:59)</option>
+                <option value="mediodia">Mediodía (12:00 – 13:59)</option>
+                <option value="tarde">Tarde (14:00 – 17:59)</option>
+                <option value="noche">Noche (18:00 – 23:59)</option>
+              </select>
+              <span class="form-error">Seleccione un rango de hora</span>
+            </div>
+
+            <div class="form-group full">
+              <label class="form-label" for="p-notas">Observaciones adicionales (opcional)</label>
+              <textarea class="form-textarea" id="p-notas" name="notas" placeholder="Equipaje, necesidades especiales, preferencias..."></textarea>
+            </div>
+
+            <div class="form-btns-row full">
+              <button type="button" class="form-btn-back" onclick="goToPanel(2)">Volver</button>
+              <button type="submit" class="form-submit" style="flex:1">Crear cuenta y reservar</button>
+            </div>
+
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- ÉXITO FINAL -->
+    <div class="reg-panel" id="panel-success">
+      <div class="form-card" style="text-align:center;padding:64px 48px">
+        <div class="form-success-icon" style="width:64px;height:64px;font-size:28px;margin:0 auto 24px">✓</div>
+        <div class="form-success-title">¡Bienvenido a ViaSeguro.EC!</div>
+        <p class="form-success-text" style="margin-top:12px;max-width:460px;margin-left:auto;margin-right:auto">
+          Su cuenta ha sido creada y su solicitud de viaje recibida. Verificaremos su identidad y le confirmaremos todo por correo electrónico y WhatsApp en las próximas horas.
+        </p>
+        <div style="margin-top:36px;padding-top:28px;border-top:1px solid rgba(242,237,227,0.06)">
+          <p style="font-size:13px;font-weight:300;color:var(--dim);line-height:1.7">
+            Mientras tanto, asegúrese de que su número celular esté activo — lo contactaremos para confirmar el viaje.
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+<!-- FORMULARIO CONDUCTOR -->
+<section id="registro-conductor" style="background:var(--navy)">
+  <div class="form-section-inner">
+    <div class="eyebrow rev" style="justify-content:center">Registro de conductor</div>
+    <h2 class="sh rev rev-d1" style="text-align:center">Comience a generar<br/>ingresos hoy.</h2>
+    <p class="rev rev-d2" style="text-align:center;font-size:16px;font-weight:300;color:var(--dim2);line-height:1.8;margin-top:8px">Complete el formulario. Verificaremos sus documentos y lo activaremos en la plataforma.</p>
+
+    <div class="form-card rev rev-d2">
+      <div class="form-body" id="formConductorBody">
+        <form id="formConductor" novalidate>
+          <div class="form-grid">
+
+            <div class="form-section-title">Datos personales</div>
+
+            <!-- Foto de perfil conductor -->
+            <div class="form-group full">
+              <label class="form-label">Foto de perfil *</label>
+              <div class="photo-upload-area" id="cPhotoArea" onclick="document.getElementById('c-foto').click()">
+                <div class="photo-preview" id="cPhotoPreview">
+                  <div class="photo-placeholder">
+                    <div class="photo-placeholder-icon">
+                      <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                        <circle cx="16" cy="12" r="5" stroke="currentColor" stroke-width="1.5"/>
+                        <path d="M4 26c0-6.627 5.373-10 12-10s12 3.373 12 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                      </svg>
+                    </div>
+                    <div class="photo-placeholder-text">Subir foto</div>
+                    <div class="photo-placeholder-hint">JPG o PNG · Máx. 5MB</div>
+                  </div>
+                </div>
+                <input type="file" id="c-foto" name="c_foto" accept="image/jpeg,image/png,image/webp" style="display:none" required/>
+              </div>
+              <span class="form-hint">Foto clara de frente, buena iluminación. Los pasajeros verán esta foto.</span>
+              <span class="form-error" id="c-foto-error">Debe subir una foto de perfil</span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="c-nombre">Nombre *</label>
+              <input class="form-input" type="text" id="c-nombre" name="nombre" placeholder="Su nombre" autocomplete="given-name" required minlength="2"/>
+              <span class="form-error">Ingrese su nombre</span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="c-apellido">Apellido *</label>
+              <input class="form-input" type="text" id="c-apellido" name="apellido" placeholder="Su apellido" autocomplete="family-name" required minlength="2"/>
+              <span class="form-error">Ingrese su apellido</span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="c-cedula">Cédula de identidad *</label>
+              <input class="form-input" type="text" id="c-cedula" name="cedula" placeholder="0000000000" maxlength="10" inputmode="numeric" pattern="[0-9]{10}" required/>
+              <span class="form-error">Ingrese una cédula ecuatoriana válida (10 dígitos)</span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="c-telefono">Teléfono celular *</label>
+              <input class="form-input" type="tel" id="c-telefono" name="telefono" placeholder="09XXXXXXXX" maxlength="10" inputmode="numeric" pattern="09[0-9]{8}" autocomplete="tel" required/>
+              <span class="form-error">Ingrese un número celular válido (09XXXXXXXX)</span>
+            </div>
+
+            <div class="form-group full">
+              <label class="form-label" for="c-email">Correo electrónico *</label>
+              <input class="form-input" type="email" id="c-email" name="email" placeholder="correo@ejemplo.com" autocomplete="email" required/>
+              <span class="form-error">Ingrese un correo electrónico válido</span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="c-password">Contraseña *</label>
+              <div class="password-wrap">
+                <input class="form-input" type="password" id="c-password" name="c_password" placeholder="Mínimo 8 caracteres" minlength="8" required autocomplete="new-password"/>
+                <button type="button" class="password-toggle" onclick="togglePassword('c-password','c-pwd-icon')" aria-label="Mostrar contraseña">
+                  <svg id="c-pwd-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+              <div class="password-strength" id="c-pwd-strength"><div class="pwd-bar" id="c-pwd-bar"></div></div>
+              <span class="form-hint" id="c-pwd-hint">Mínimo 8 caracteres, incluya números y letras</span>
+              <span class="form-error">La contraseña debe tener al menos 8 caracteres</span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="c-password2">Confirmar contraseña *</label>
+              <div class="password-wrap">
+                <input class="form-input" type="password" id="c-password2" name="c_password2" placeholder="Repita su contraseña" required autocomplete="new-password"/>
+                <button type="button" class="password-toggle" onclick="togglePassword('c-password2','c-pwd2-icon')" aria-label="Mostrar contraseña">
+                  <svg id="c-pwd2-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+              <span class="form-error" id="c-pwd-match-error">Las contraseñas no coinciden</span>
+            </div>
+
+            <div class="form-group full">
+              <label class="form-label" for="c-ciudad">Ciudad de base *</label>
+              <select class="form-select" id="c-ciudad" name="ciudad" required>
+                <option value="">Seleccione su ciudad principal</option>
+                <option value="ambato">Ambato</option>
+                <option value="quito">Quito</option>
+                <option value="riobamba">Riobamba</option>
+                <option value="latacunga">Latacunga</option>
+                <option value="banos">Baños</option>
+              </select>
+              <span class="form-error">Seleccione su ciudad de base</span>
+            </div>
+
+            <div class="form-section-title">Referencia de pánico</div>
+
+            <div class="form-group full">
+              <div style="background:rgba(201,168,76,0.06);border:1px solid var(--gold-border);border-radius:var(--radius);padding:14px 18px;display:flex;align-items:flex-start;gap:12px;">
+                <div style="color:var(--gold);flex-shrink:0;margin-top:2px;">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg>
+                </div>
+                <p style="font-size:12px;font-weight:300;color:var(--dim2);line-height:1.65;margin:0;">
+                  Si presiona el <strong style="color:var(--gold);font-weight:500;">botón de pánico</strong> durante un viaje, esta persona recibirá automáticamente su ubicación exacta, los datos del pasajero y el estado del viaje en tiempo real.
+                </p>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="c-ref-nombre">Nombre completo *</label>
+              <input class="form-input" type="text" id="c-ref-nombre" name="ref_nombre" placeholder="Nombre completo" required minlength="3"/>
+              <span class="form-error">Ingrese el nombre de la referencia de pánico</span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="c-ref-relacion">Relación *</label>
+              <select class="form-select" id="c-ref-relacion" name="ref_relacion" required>
+                <option value="">Seleccione</option>
+                <option value="padre">Padre / Madre</option>
+                <option value="conyugue">Cónyuge / Pareja</option>
+                <option value="hermano">Hermano / Hermana</option>
+                <option value="hijo">Hijo / Hija</option>
+                <option value="amigo">Amigo / Amiga</option>
+                <option value="otro">Otro familiar</option>
+              </select>
+              <span class="form-error">Seleccione la relación</span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="c-ref-telefono">Teléfono celular *</label>
+              <input class="form-input" type="tel" id="c-ref-telefono" name="ref_telefono" placeholder="09XXXXXXXX" maxlength="10" inputmode="numeric" pattern="09[0-9]{8}" required/>
+              <span class="form-error">Ingrese un número celular válido (09XXXXXXXX)</span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="c-ref-whatsapp">WhatsApp (opcional)</label>
+              <input class="form-input" type="tel" id="c-ref-whatsapp" name="ref_whatsapp" placeholder="09XXXXXXXX" maxlength="10" inputmode="numeric"/>
+              <span class="form-hint">Si tiene WhatsApp, el aviso llegará también por ahí</span>
+            </div>
+
+            <div class="form-group full">
+              <label class="form-label" for="c-ref-email">Correo electrónico del contacto (opcional)</label>
+              <input class="form-input" type="email" id="c-ref-email" name="ref_email" placeholder="correo@ejemplo.com"/>
+              <span class="form-hint">Recibirá una copia del aviso de emergencia por correo</span>
+            </div>
+
+            <div class="form-section-title">Datos del vehículo</div>
+
+            <div class="form-group">
+              <label class="form-label" for="c-marca">Marca del vehículo *</label>
+              <input class="form-input" type="text" id="c-marca" name="marca" placeholder="Toyota, Chevrolet, Hyundai..." required/>
+              <span class="form-error">Ingrese la marca del vehículo</span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="c-modelo">Modelo *</label>
+              <input class="form-input" type="text" id="c-modelo" name="modelo" placeholder="Hilux, Aveo, Tucson..." required/>
+              <span class="form-error">Ingrese el modelo del vehículo</span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="c-anio">Año *</label>
+              <input class="form-input" type="number" id="c-anio" name="anio" placeholder="2022" inputmode="numeric" required/>
+              <span class="form-hint" id="c-anio-hint">Máximo 10 años de antigüedad — regulación ANT</span>
+              <span class="form-error" id="c-anio-error">El vehículo no puede tener más de 10 años de antigüedad</span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="c-placa">Placa *</label>
+              <input class="form-input" type="text" id="c-placa" name="placa" placeholder="ABC-1234" maxlength="8" style="text-transform:uppercase" required/>
+              <span class="form-error">Ingrese la placa del vehículo</span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="c-asientos">Asientos disponibles *</label>
+              <select class="form-select" id="c-asientos" name="asientos" required>
+                <option value="">Seleccione</option>
+                <option value="1">1 asiento</option>
+                <option value="2">2 asientos</option>
+                <option value="3">3 asientos</option>
+                <option value="4">4 asientos</option>
+              </select>
+              <span class="form-error">Seleccione la cantidad de asientos</span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="c-tipo">Tipo de servicio *</label>
+              <select class="form-select" id="c-tipo" name="tipo" required>
+                <option value="">Seleccione</option>
+                <option value="compartido">Asientos individuales compartidos</option>
+                <option value="completo">Vehículo completo</option>
+                <option value="ambos">Ambos</option>
+              </select>
+              <span class="form-error">Seleccione el tipo de servicio</span>
+            </div>
+
+            <div class="form-section-title">Documentación</div>
+
+            <div class="form-group full">
+              <label class="form-label" for="c-licencia">Número de licencia de conducir *</label>
+              <input class="form-input" type="text" id="c-licencia" name="licencia" placeholder="Número de licencia" required/>
+              <span class="form-hint">Tipo profesional requerido para transporte interprovincial</span>
+              <span class="form-error">Ingrese su número de licencia</span>
+            </div>
+
+            <!-- Foto cédula conductor -->
+            <div class="form-group full">
+              <label class="form-label">Foto de cédula de identidad *</label>
+              <div class="doc-upload-area" id="cCedulaArea" onclick="document.getElementById('c-cedula-foto').click()">
+                <div class="doc-preview-inner" id="cCedulaPreview">
+                  <div class="doc-upload-icon">
+                    <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                      <rect x="2" y="5" width="24" height="18" rx="2" stroke="currentColor" stroke-width="1.5"/>
+                      <circle cx="9" cy="13" r="3" stroke="currentColor" stroke-width="1.2"/>
+                      <path d="M15 11h6M15 15h4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+                    </svg>
+                  </div>
+                  <div class="doc-upload-text">Subir foto de cédula</div>
+                  <div class="doc-upload-hint">Parte frontal — foto nítida con todos los bordes visibles</div>
+                </div>
+                <input type="file" id="c-cedula-foto" name="c_cedula_foto" accept="image/jpeg,image/png" style="display:none" required/>
+              </div>
+              <span class="form-error" id="c-cedula-foto-error">Debe subir la foto de su cédula de identidad</span>
+            </div>
+
+            <!-- Foto licencia conductor -->
+            <div class="form-group full">
+              <label class="form-label">Foto de licencia de conducir *</label>
+              <div class="doc-upload-area" id="cLicenciaArea" onclick="document.getElementById('c-licencia-foto').click()">
+                <div class="doc-preview-inner" id="cLicenciaPreview">
+                  <div class="doc-upload-icon">
+                    <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                      <rect x="2" y="5" width="24" height="18" rx="2" stroke="currentColor" stroke-width="1.5"/>
+                      <circle cx="9" cy="13" r="3" stroke="currentColor" stroke-width="1.2"/>
+                      <path d="M15 11h6M15 15h6M15 19h3" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+                    </svg>
+                  </div>
+                  <div class="doc-upload-text">Subir foto de licencia</div>
+                  <div class="doc-upload-hint">Licencia vigente — ambas caras si es necesario</div>
+                </div>
+                <input type="file" id="c-licencia-foto" name="c_licencia_foto" accept="image/jpeg,image/png" style="display:none" required/>
+              </div>
+              <span class="form-error" id="c-licencia-foto-error">Debe subir la foto de su licencia de conducir</span>
+            </div>
+
+            <!-- Foto vehículo -->
+            <div class="form-group full">
+              <label class="form-label">Foto del vehículo *</label>
+              <div class="doc-upload-area" id="cVehiculoArea" onclick="document.getElementById('c-vehiculo-foto').click()">
+                <div class="doc-preview-inner" id="cVehiculoPreview">
+                  <div class="doc-upload-icon">
+                    <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                      <path d="M4 16l2-6h16l2 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                      <rect x="2" y="16" width="24" height="7" rx="1.5" stroke="currentColor" stroke-width="1.5"/>
+                      <circle cx="8" cy="23" r="2" stroke="currentColor" stroke-width="1.2"/>
+                      <circle cx="20" cy="23" r="2" stroke="currentColor" stroke-width="1.2"/>
+                    </svg>
+                  </div>
+                  <div class="doc-upload-text">Subir foto del vehículo</div>
+                  <div class="doc-upload-hint">Vista exterior con la placa visible — buena iluminación</div>
+                </div>
+                <input type="file" id="c-vehiculo-foto" name="c_vehiculo_foto" accept="image/jpeg,image/png" style="display:none" required/>
+              </div>
+              <span class="form-error" id="c-vehiculo-foto-error">Debe subir una foto del vehículo con la placa visible</span>
+            </div>
+
+            <div class="doc-tips full">
+              <div class="doc-tip">
+                <div class="doc-tip-icon">✓</div>
+                <span>Documentos vigentes — sin vencimientos próximos</span>
+              </div>
+              <div class="doc-tip">
+                <div class="doc-tip-icon">✓</div>
+                <span>Imágenes nítidas con buena iluminación y todos los bordes visibles</span>
+              </div>
+              <div class="doc-tip">
+                <div class="doc-tip-icon">✗</div>
+                <span>No suba documentos vencidos, dañados o ilegibles — su cuenta será rechazada</span>
+              </div>
+            </div>
+
+            <div class="form-group full">
+              <label class="form-label" for="c-rutas">Rutas que realiza habitualmente *</label>
+              <select class="form-select" id="c-rutas" name="rutas" required>
+                <option value="">Seleccione su ruta principal</option>
+                <option value="ambato-quito">Ambato ↔ Quito</option>
+                <option value="ambato-riobamba">Ambato ↔ Riobamba</option>
+                <option value="ambato-latacunga">Ambato ↔ Latacunga</option>
+                <option value="ambato-banos">Ambato ↔ Baños</option>
+                <option value="quito-riobamba">Quito ↔ Riobamba</option>
+                <option value="quito-tababela">Quito ↔ Aeropuerto Tababela</option>
+                <option value="otras">Otras rutas de la red</option>
+              </select>
+              <span class="form-error">Seleccione su ruta principal</span>
+            </div>
+
+            <div class="form-group full">
+              <label class="form-label" for="c-notas">Información adicional (opcional)</label>
+              <textarea class="form-textarea" id="c-notas" name="notas" placeholder="Horarios habituales, rutas adicionales, preguntas..."></textarea>
+            </div>
+
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" id="c-terminos" name="terminos" required/>
+              <label class="form-check-label" for="c-terminos">
+                He leído y acepto los <a href="#legal">Términos y Condiciones</a> de ViaSeguro.EC. Entiendo que opero como conductor independiente y no como empleado de la plataforma.
+              </label>
+            </div>
+            <div class="form-error" id="c-terminos-error" style="grid-column:1/-1;display:none">Debe aceptar los términos y condiciones para continuar</div>
+
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" id="c-veracidad" name="veracidad" required/>
+              <label class="form-check-label" for="c-veracidad">
+                Confirmo que todos los datos proporcionados son verídicos y que mi documentación está vigente. Entiendo que la presentación de información falsa resultará en la suspensión permanente de mi cuenta.
+              </label>
+            </div>
+            <div class="form-error" id="c-veracidad-error" style="grid-column:1/-1;display:none">Debe confirmar la veracidad de sus datos</div>
+
+            <button type="submit" class="form-submit">Enviar solicitud de registro</button>
+
+          </div>
+        </form>
+      </div>
+      <div class="form-success" id="formConductorSuccess">
+        <div class="form-success-icon">✓</div>
+        <div class="form-success-title">¡Solicitud recibida!</div>
+        <p class="form-success-text">Hemos recibido su solicitud de registro como conductor. Revisaremos su documentación y nos comunicaremos con usted en un plazo de 24 a 48 horas para continuar el proceso de verificación.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LEGAL -->
+<section id="legal">
+  <div class="legal-inner">
+    <div class="eyebrow rev" style="justify-content:center">Marco legal</div>
+    <h2 class="sh rev rev-d1" style="text-align:center;font-size:clamp(32px,5vw,56px)">Transparencia<br/>desde el principio.</h2>
+    <div class="legal-box rev rev-d2">
+      <p>ViaSeguro.EC es una plataforma tecnológica — no una empresa de transporte. Conectamos a conductores y pasajeros independientes para que puedan coordinar viajes entre ellos.</p>
+      <p>Al registrarse, conductores y pasajeros aceptan términos y condiciones que establecen con claridad la naturaleza de la relación entre las partes. La plataforma facilita la conexión; la responsabilidad del viaje es entre conductor y pasajero.</p>
+      <div class="legal-notice">
+        <p>Este modelo está respaldado por estructura jurídica redactada específicamente para la legislación ecuatoriana vigente.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section id="cta">
+  <div class="cta-bg" aria-hidden="true"></div>
+  <div class="cta-bottom-line" aria-hidden="true"></div>
+  <div class="cta-inner">
+    <div class="cta-eyebrow rev">Comience ahora</div>
+    <h2 class="cta-h rev rev-d1">Viaje<br/>diferente.</h2>
+    <p class="cta-slogan rev rev-d2">"Sabe quién lo lleva. Sabe a dónde va."</p>
+    <div class="cta-btns rev rev-d3">
+      <a href="#registro-pasajero" class="btn-gold">Registrarme como pasajero</a>
+      <a href="#registro-conductor" class="btn-outline">Quiero ser conductor</a>
+    </div>
+    <p class="cta-disclaimer rev rev-d4">Plataforma en lanzamiento · Ecuador · ViaSeguro.EC</p>
+  </div>
+</section>
+
+</main>
+
+<!-- LOGIN MODAL -->
+<div class="modal-overlay" id="loginModal" role="dialog" aria-modal="true" aria-label="Iniciar sesión">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeLoginModal()" aria-label="Cerrar">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+
+    <div class="modal-tabs">
+      <button class="modal-tab active" id="loginTabPasajero" onclick="switchLoginTab('pasajero')">Pasajero</button>
+      <button class="modal-tab" id="loginTabConductor" onclick="switchLoginTab('conductor')">Conductor</button>
+    </div>
+
+    <div class="modal-body">
+      <div class="modal-logo">Via<span class="dot">Seguro</span><span class="ext">.EC</span></div>
+      <div class="modal-title" id="loginTitle">Bienvenido de vuelta</div>
+      <div class="modal-sub" id="loginSub">Ingrese con su cuenta de pasajero</div>
+
+      <div class="modal-error-banner" id="loginErrorBanner"></div>
+      <div class="modal-success-banner" id="loginSuccessBanner"></div>
+
+      <!-- Login form -->
+      <div id="loginFormWrap">
+        <form class="modal-form" id="loginForm" novalidate>
+          <div class="form-group">
+            <label class="form-label" for="login-email">Correo electrónico</label>
+            <input class="form-input" type="email" id="login-email" name="email" placeholder="correo@ejemplo.com" autocomplete="email" required/>
+            <span class="form-error">Ingrese su correo electrónico</span>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="login-password">Contraseña</label>
+            <div class="password-wrap">
+              <input class="form-input" type="password" id="login-password" name="password" placeholder="Su contraseña" autocomplete="current-password" required/>
+              <button type="button" class="password-toggle" onclick="togglePassword('login-password','login-pwd-icon')" aria-label="Mostrar contraseña">
+                <svg id="login-pwd-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+              </button>
+            </div>
+            <span class="form-error">Ingrese su contraseña</span>
+          </div>
+          <button type="button" class="modal-forgot" onclick="showForgotPassword()">¿Olvidó su contraseña?</button>
+          <button type="submit" class="modal-submit" id="loginBtn">Ingresar</button>
+        </form>
+
+        <div class="modal-switch">
+          ¿No tiene cuenta? <a onclick="closeLoginModal(); setTimeout(()=>{ document.getElementById('registro-pasajero').scrollIntoView({behavior:'smooth'}); }, 200)" id="loginRegisterLink">Regístrese aquí</a>
+        </div>
+      </div>
+
+      <!-- Forgot password form -->
+      <div id="forgotFormWrap" style="display:none">
+        <div style="margin-bottom:20px">
+          <button type="button" onclick="hideForgotPassword()" style="background:none;border:none;cursor:pointer;color:var(--gold);font-size:12px;letter-spacing:0.08em;display:flex;align-items:center;gap:6px;padding:0">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+            Volver al inicio de sesión
+          </button>
+        </div>
+        <div style="font-family:var(--serif);font-size:20px;font-weight:700;color:var(--white);margin-bottom:8px">Recuperar contraseña</div>
+        <div style="font-size:13px;font-weight:300;color:var(--dim);margin-bottom:24px;line-height:1.6">Ingrese su correo y le enviaremos instrucciones para restablecer su contraseña.</div>
+        <form class="modal-form" id="forgotForm" novalidate>
+          <div class="form-group">
+            <label class="form-label" for="forgot-email">Correo electrónico</label>
+            <input class="form-input" type="email" id="forgot-email" name="email" placeholder="correo@ejemplo.com" required/>
+            <span class="form-error">Ingrese su correo electrónico</span>
+          </div>
+          <button type="submit" class="modal-submit" id="forgotBtn">Enviar instrucciones</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- DASHBOARD (post-login) -->
+<div class="dashboard-overlay" id="dashboard">
+  <nav class="dash-nav">
+    <div class="dash-nav-logo">Via<span class="dot">Seguro</span><span class="ext">.EC</span></div>
+    <div class="dash-nav-right">
+      <span class="dash-user-name" id="dashUserName"></span>
+      <button class="dash-logout" onclick="logout()">Cerrar sesión</button>
+    </div>
+  </nav>
+  <div class="dash-body">
+    <div class="dash-welcome">Hola, <span id="dashFirstName"></span></div>
+    <div class="dash-role-badge" id="dashRoleBadge"></div>
+
+    <!-- Pasajero dashboard -->
+    <div id="dashPasajero">
+      <div class="dash-cards">
+        <div class="dash-card">
+          <div class="dash-card-label">Viajes realizados</div>
+          <div class="dash-card-value">0</div>
+          <div class="dash-card-sub">Su historial aparecerá aquí</div>
+        </div>
+        <div class="dash-card">
+          <div class="dash-card-label">Próximo viaje</div>
+          <div class="dash-card-value" style="font-size:20px;padding-top:6px">Pendiente</div>
+          <div class="dash-card-sub">Confirmaremos su reserva pronto</div>
+        </div>
+        <div class="dash-card">
+          <div class="dash-card-label">Estado de cuenta</div>
+          <div class="dash-card-value" style="font-size:20px;color:var(--gold);padding-top:6px">En verificación</div>
+          <div class="dash-card-sub">Revisamos su identidad</div>
+        </div>
+      </div>
+
+      <div class="dash-section-title">Sus datos</div>
+      <div class="dash-info-grid" id="dashPasajeroInfo"></div>
+
+      <div class="dash-alert">
+        <div class="dash-alert-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg>
+        </div>
+        <div>Su identidad está siendo verificada. Una vez aprobada, su primer viaje quedará confirmado y recibirá los datos del conductor por WhatsApp y correo electrónico.</div>
+      </div>
+    </div>
+
+    <!-- Conductor dashboard -->
+    <div id="dashConductor" style="display:none">
+      <div class="dash-cards">
+        <div class="dash-card">
+          <div class="dash-card-label">Estado de solicitud</div>
+          <div class="dash-card-value" style="font-size:20px;color:var(--gold);padding-top:6px">En revisión</div>
+          <div class="dash-card-sub">Verificando documentos</div>
+        </div>
+        <div class="dash-card">
+          <div class="dash-card-label">Viajes completados</div>
+          <div class="dash-card-value">0</div>
+          <div class="dash-card-sub">Se irán registrando aquí</div>
+        </div>
+        <div class="dash-card">
+          <div class="dash-card-label">Ganancias acumuladas</div>
+          <div class="dash-card-value">$0</div>
+          <div class="dash-card-sub">Pago automático cada viernes</div>
+        </div>
+      </div>
+
+      <div class="dash-section-title">Sus datos registrados</div>
+      <div class="dash-info-grid" id="dashConductorInfo"></div>
+
+      <div class="dash-alert">
+        <div class="dash-alert-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg>
+        </div>
+        <div>Su solicitud está siendo revisada por el equipo de ViaSeguro.EC. El proceso toma entre 24 y 48 horas. Una vez aprobado recibirá un mensaje por WhatsApp para activar su cuenta y empezar a recibir viajes.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CHAT WIDGET -->
+<button class="chat-btn" id="chatBtn" onclick="toggleChat()" aria-label="Abrir asistente ViaSeguro">
+  <svg id="chatBtnIcon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="2">
+    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+  </svg>
+  <div class="chat-badge" id="chatBadge">1</div>
+</button>
+
+<div class="chat-window" id="chatWindow">
+  <div class="chat-header">
+    <div class="chat-header-left">
+      <div class="chat-avatar">VS</div>
+      <div>
+        <div class="chat-header-name">Asistente ViaSeguro</div>
+        <div class="chat-header-status"><div class="chat-status-dot"></div>En línea ahora</div>
+      </div>
+    </div>
+    <button class="chat-close" onclick="toggleChat()" aria-label="Cerrar chat">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+  </div>
+
+  <div class="chat-messages" id="chatMessages"></div>
+
+  <div class="chat-suggestions" id="chatSuggestions">
+    <button class="chat-suggestion" onclick="sendSuggestion(this)">¿Cómo funciona?</button>
+    <button class="chat-suggestion" onclick="sendSuggestion(this)">Rutas disponibles</button>
+    <button class="chat-suggestion" onclick="sendSuggestion(this)">¿Cuánto cuesta?</button>
+    <button class="chat-suggestion" onclick="sendSuggestion(this)">Quiero ser conductor</button>
+  </div>
+
+  <div class="chat-input-row">
+    <textarea class="chat-input" id="chatInput" placeholder="Escriba su consulta..." rows="1"
+      onkeydown="if(event.key==='Enter'&&!event.shiftKey){event.preventDefault();sendMessage()}"
+      oninput="this.style.height='auto';this.style.height=Math.min(this.scrollHeight,80)+'px'"></textarea>
+    <button class="chat-send" id="chatSendBtn" onclick="sendMessage()" aria-label="Enviar">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="2.5"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+    </button>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer role="contentinfo">
+  <div class="foot-inner">
+    <div class="foot-top">
+      <div>
+        <div class="foot-brand-logo">Via<span class="dot">Seguro</span><span class="ext">.EC</span></div>
+        <div class="foot-brand-slogan">"Sabe quién lo lleva. Sabe a dónde va."</div>
+        <div class="foot-brand-desc">Plataforma tecnológica que conecta pasajeros con conductores independientes para viajes interprovinciales seguros y verificados en Ecuador.</div>
+      </div>
+      <div class="foot-col">
+        <div class="foot-col-title">Plataforma</div>
+        <ul>
+          <li><a href="#quienes">Nosotros</a></li>
+          <li><a href="#como">Cómo funciona</a></li>
+          <li><a href="#seguridad">Seguridad</a></li>
+          <li><a href="#rutas">Red de rutas</a></li>
+          <li><a href="#legal">Marco legal</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <div class="foot-col-title">Para pasajeros</div>
+        <ul>
+          <li><a href="#registro-pasajero">Registrarme</a></li>
+          <li><a href="#como">Cómo reservar</a></li>
+          <li><a href="#pagos">Formas de pago</a></li>
+          <li><a href="#faq">Preguntas frecuentes</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <div class="foot-col-title">Para conductores</div>
+        <ul>
+          <li><a href="#registro-conductor">Registrarme</a></li>
+          <li><a href="#conductores">Beneficios</a></li>
+          <li><a href="#como">Cómo funciona</a></li>
+          <li><a href="#pagos">Cómo cobro</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <div class="foot-copy">© 2026 ViaSeguro.EC — Todos los derechos reservados</div>
+      <div class="foot-legal-note">Plataforma tecnológica. No es empresa de transporte. La responsabilidad del viaje es entre conductor y pasajero.</div>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ── NAV ── */
+const mainNav = document.getElementById('mainNav');
+const burgerBtn = document.getElementById('burgerBtn');
+const mobNav = document.getElementById('mobNav');
+let navOpen = false;
+
+window.addEventListener('scroll', () => {
+  mainNav.classList.toggle('solid', window.scrollY > 60);
+}, {passive:true});
+
+function toggleNav() {
+  navOpen = !navOpen;
+  mobNav.style.display = navOpen ? 'flex' : 'none';
+  burgerBtn.classList.toggle('open', navOpen);
+  burgerBtn.setAttribute('aria-expanded', navOpen);
+}
+function closeMobNav() {
+  navOpen = false;
+  mobNav.style.display = 'none';
+  burgerBtn.classList.remove('open');
+  burgerBtn.setAttribute('aria-expanded', 'false');
+}
+document.addEventListener('click', (e) => {
+  if (navOpen && !e.target.closest('.main-nav') && !e.target.closest('#mobNav')) closeMobNav();
+});
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && navOpen) closeMobNav();
+});
+
+/* ── SCROLL REVEAL ── */
+const revObs = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('on');
+      revObs.unobserve(e.target);
+    }
+  });
+}, {threshold:0.08, rootMargin:'0px 0px -30px 0px'});
+document.querySelectorAll('.rev').forEach(el => revObs.observe(el));
+
+/* ── TABS ── */
+function switchTab(tab) {
+  document.querySelectorAll('.como-tab').forEach((t, i) => {
+    const active = (i===0 && tab==='pasajero') || (i===1 && tab==='conductor');
+    t.classList.toggle('active', active);
+    t.setAttribute('aria-selected', active);
+  });
+  document.getElementById('tab-pasajero').classList.toggle('active', tab==='pasajero');
+  document.getElementById('tab-conductor').classList.toggle('active', tab==='conductor');
+}
+
+/* ── FAQ ── */
+function toggleFaq(el) {
+  const item = el.closest('.faq-item');
+  const wasOpen = item.classList.contains('open');
+  document.querySelectorAll('.faq-item.open').forEach(i => {
+    i.classList.remove('open');
+    i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+  });
+  if (!wasOpen) {
+    item.classList.add('open');
+    el.setAttribute('aria-expanded','true');
+  }
+}
+
+/* ── VEHICLE YEAR: 5 años para registro nuevo ── */
+(function(){
+  const anioInput = document.getElementById('c-anio');
+  if(!anioInput) return;
+  const currentYear = new Date().getFullYear();
+  const minYear = currentYear - 5;  // Para ingreso: máximo 5 años
+  anioInput.min = minYear;
+  anioInput.max = currentYear;
+  const hint = document.getElementById('c-anio-hint');
+  if(hint) hint.textContent = `Entre ${minYear} y ${currentYear} — vehículos de hasta 5 años para nuevos conductores`;
+  const err = document.getElementById('c-anio-error');
+  if(err) err.textContent = `Para registrarse, el vehículo debe ser del ${minYear} o posterior (máximo 5 años)`;
+})();
+
+/* ── CÉDULA ECUATORIANA: Algoritmo de Módulo 10 ── */
+function validarCedulaEcuador(cedula) {
+  if(!/^\d{10}$/.test(cedula)) return false;
+  const provincia = parseInt(cedula.substring(0, 2));
+  if(provincia < 1 || provincia > 24) return false;
+  const tercerDigito = parseInt(cedula[2]);
+  if(tercerDigito >= 6) return false; // personas naturales: tercer dígito < 6
+  const coeficientes = [2,1,2,1,2,1,2,1,2];
+  let suma = 0;
+  for(let i = 0; i < 9; i++){
+    let val = parseInt(cedula[i]) * coeficientes[i];
+    if(val >= 10) val -= 9;
+    suma += val;
+  }
+  const digitoVerificador = suma % 10 === 0 ? 0 : 10 - (suma % 10);
+  return digitoVerificador === parseInt(cedula[9]);
+}
+
+/* ── FORM VALIDATION ENGINE ── */
+function validateField(field) {
+  const group = field.closest('.form-group');
+  if (!group) return true;
+
+  let valid = true;
+  const val = field.value.trim();
+
+  // Skip validation display if field is empty and not required
+  if(!field.hasAttribute('required') && val === '') return true;
+
+  // Empty required field
+  if(field.hasAttribute('required') && val === '') {
+    valid = false;
+  } else {
+    // Browser native validity first
+    valid = field.checkValidity();
+
+    // Custom: email format
+    if(field.type === 'email' && valid && val !== '') {
+      valid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    }
+
+    // Custom: cédula ecuatoriana
+    if((field.id === 'p-cedula' || field.id === 'c-cedula') && val !== '') {
+      valid = validarCedulaEcuador(val);
+    }
+
+    // Registro nuevo: vehículo máximo 5 años de antigüedad
+    // Conductores ya activos: hasta 10 años (validado en el backend/dashboard)
+    if(field.id === 'c-anio' && val !== '') {
+      const yr = parseInt(val);
+      const now = new Date().getFullYear();
+      valid = !isNaN(yr) && yr >= (now - 5) && yr <= now;
+    }
+
+    // Custom: password2 match (pasajero)
+    if(field.id === 'p-password2' && val !== '') {
+      const p1 = document.getElementById('p-password');
+      valid = p1 && p1.value === val;
+    }
+
+    // Custom: password2 match (conductor)
+    if(field.id === 'c-password2' && val !== '') {
+      const p1 = document.getElementById('c-password');
+      valid = p1 && p1.value === val;
+    }
+  }
+
+  // Always show error state when invalid (not just on blur)
+  const isEmpty = val === '';
+  group.classList.toggle('has-error', !valid && !isEmpty);
+  field.classList.toggle('invalid', !valid && !isEmpty);
+  field.classList.toggle('valid', valid && !isEmpty);
+  return valid;
+}
+
+function validateForm(formEl) {
+  let allValid = true;
+  const fields = formEl.querySelectorAll('input[required], select[required], textarea[required]');
+  fields.forEach(field => {
+    // Force show errors on all empty fields on submit
+    const val = field.value.trim();
+    const group = field.closest('.form-group');
+    if(field.hasAttribute('required') && val === '') {
+      if(group) group.classList.add('has-error');
+      field.classList.add('invalid');
+      field.classList.remove('valid');
+      allValid = false;
+    } else {
+      const valid = validateField(field);
+      if (!valid) allValid = false;
+    }
+  });
+  return allValid;
+}
+
+/* ── SCROLL TO FIRST ERROR ── */
+function scrollToFirstError(formEl) {
+  // Try has-error groups first, then any invalid fields
+  const firstErrGroup = formEl.querySelector('.form-group.has-error');
+  if(firstErrGroup) {
+    firstErrGroup.scrollIntoView({behavior:'smooth', block:'center'});
+    // Focus first invalid input within the group
+    const inp = firstErrGroup.querySelector('input.invalid, select.invalid, textarea.invalid');
+    if(inp) setTimeout(() => inp.focus(), 400);
+    return;
+  }
+  const firstInvalid = formEl.querySelector('input.invalid, select.invalid');
+  if(firstInvalid) {
+    firstInvalid.scrollIntoView({behavior:'smooth', block:'center'});
+    setTimeout(() => firstInvalid.focus(), 400);
+  }
+}
+
+/* ── LIVE VALIDATION ON BLUR / INPUT ── */
+document.querySelectorAll('.form-input, .form-select, .form-textarea').forEach(field => {
+  field.addEventListener('blur', () => validateField(field));
+  field.addEventListener('input', () => {
+    if (field.classList.contains('invalid') || field.classList.contains('valid')) {
+      validateField(field);
+    }
+  });
+  // Selects: validate on change always
+  if(field.tagName === 'SELECT') {
+    field.addEventListener('change', () => validateField(field));
+  }
+});
+
+/* ── ORIGIN / DESTINATION SYNC (both directions) ── */
+(function(){
+  const origen = document.getElementById('p-origen');
+  const destino = document.getElementById('p-destino');
+  if(!origen || !destino) return;
+
+  function syncFrom(changed, other) {
+    const val = changed.value;
+    Array.from(other.options).forEach(opt => {
+      opt.disabled = opt.value !== '' && opt.value === val;
+    });
+    if(other.value === val && val !== '') {
+      other.value = '';
+      validateField(other);
+    }
+  }
+
+  origen.addEventListener('change', () => syncFrom(origen, destino));
+  destino.addEventListener('change', () => syncFrom(destino, origen));
+})();
+
+/* ── CONDUCTOR FORM SUBMIT ── */
+const formConductorEl = document.getElementById('formConductor');
+if (formConductorEl) {
+  formConductorEl.addEventListener('submit', function(e) {
+    e.preventDefault();
+
+    const termsEl = document.getElementById('c-terminos');
+    const termsErr = document.getElementById('c-terminos-error');
+    const veracEl = document.getElementById('c-veracidad');
+    const veracErr = document.getElementById('c-veracidad-error');
+    const termsOk = termsEl.checked;
+    const veracOk = veracEl.checked;
+    if(termsErr) termsErr.style.display = termsOk ? 'none' : 'block';
+    if(veracErr) veracErr.style.display = veracOk ? 'none' : 'block';
+
+    // File uploads
+    const cFotoOk = document.getElementById('c-foto')?.files.length > 0;
+    const cCedulaOk = document.getElementById('c-cedula-foto')?.files.length > 0;
+    const cLicOk = document.getElementById('c-licencia-foto')?.files.length > 0;
+    const cVehOk = document.getElementById('c-vehiculo-foto')?.files.length > 0;
+    const errIds = ['c-foto-error','c-cedula-foto-error','c-licencia-foto-error','c-vehiculo-foto-error'];
+    const fileOks = [cFotoOk, cCedulaOk, cLicOk, cVehOk];
+    errIds.forEach((id, i) => {
+      const el = document.getElementById(id);
+      if(el) el.style.display = fileOks[i] ? 'none' : 'block';
+    });
+
+    // Password match for conductor
+    const cPwdMatch = validateConductorPasswordMatch();
+
+    const fieldsValid = validateForm(this);
+
+    const allFilesOk = cFotoOk && cCedulaOk && cLicOk && cVehOk;
+    if (!fieldsValid || !termsOk || !veracOk || !allFilesOk || !cPwdMatch) {
+      if(!allFilesOk) {
+        const firstFileErr = this.querySelector('[id$="-foto-error"]:not([style*="none"])');
+        if(firstFileErr) firstFileErr.scrollIntoView({behavior:'smooth', block:'center'});
+        return;
+      }
+      scrollToFirstError(this);
+      return;
+    }
+
+    const btn = this.querySelector('.form-submit');
+    btn.disabled = true;
+    btn.textContent = 'Enviando solicitud...';
+
+    // Build form data object for submission
+    const formData = collectFormData(this);
+    submitToEmail('conductor', formData, btn);
+  });
+}
+
+/* ── COLLECT FORM DATA ── */
+function collectFormData(formEl) {
+  const data = {};
+  const fields = formEl.querySelectorAll('input:not([type=file]):not([type=checkbox]):not([type=password]), select, textarea');
+  fields.forEach(f => { if(f.name) data[f.name] = f.value; });
+  const checks = formEl.querySelectorAll('input[type=checkbox]');
+  checks.forEach(c => { if(c.name) data[c.name] = c.checked ? 'Sí' : 'No'; });
+  return data;
+}
+
+/* ── EMAIL SUBMISSION via Formspree ── */
+// INSTRUCCIÓN: Reemplaza FORMSPREE_ID_PASAJERO y FORMSPREE_ID_CONDUCTOR
+// con los IDs de tus formularios en formspree.io (gratuito, sin servidor)
+const FORMSPREE_PASAJERO = 'https://formspree.io/f/FORMSPREE_ID_PASAJERO';
+const FORMSPREE_CONDUCTOR = 'https://formspree.io/f/FORMSPREE_ID_CONDUCTOR';
+
+async function submitToEmail(type, data, btn) {
+  const endpoint = type === 'conductor' ? FORMSPREE_CONDUCTOR : FORMSPREE_PASAJERO;
+
+  // If Formspree not configured, simulate (remove this block when configured)
+  if(endpoint.includes('FORMSPREE_ID')) {
+    setTimeout(() => {
+      if(type === 'conductor') {
+        document.getElementById('formConductorBody').classList.add('hidden');
+        document.getElementById('formConductorSuccess').classList.add('show');
+        document.getElementById('formConductorSuccess').scrollIntoView({behavior:'smooth', block:'center'});
+      } else {
+        showPasajeroSuccess();
+      }
+    }, 1400);
+    return;
+  }
+
+  try {
+    const res = await fetch(endpoint, {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
+      body: JSON.stringify(data)
+    });
+    if(res.ok) {
+      if(type === 'conductor') {
+        document.getElementById('formConductorBody').classList.add('hidden');
+        document.getElementById('formConductorSuccess').classList.add('show');
+        document.getElementById('formConductorSuccess').scrollIntoView({behavior:'smooth', block:'center'});
+      } else {
+        showPasajeroSuccess();
+      }
+    } else {
+      btn.disabled = false;
+      btn.textContent = type === 'conductor' ? 'Enviar solicitud de registro' : 'Crear cuenta y reservar';
+      alert('Hubo un problema al enviar. Por favor intente de nuevo o contáctenos por WhatsApp.');
+    }
+  } catch(err) {
+    btn.disabled = false;
+    btn.textContent = type === 'conductor' ? 'Enviar solicitud de registro' : 'Crear cuenta y reservar';
+    alert('Error de conexión. Verifique su internet e intente de nuevo.');
+  }
+}
+
+function showPasajeroSuccess() {
+  document.querySelectorAll('.reg-panel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.reg-step').forEach(s => {
+    s.classList.remove('active');
+    s.classList.add('done');
+  });
+  document.querySelectorAll('.reg-step-line').forEach(l => l.classList.add('done'));
+  document.getElementById('panel-success').classList.add('active');
+  document.getElementById('panel-success').scrollIntoView({behavior:'smooth', block:'center'});
+}
+
+/* ── MULTI-STEP: dates ── */
+(function(){
+  const today = new Date();
+  const yyyy = today.getFullYear();
+  const mm = String(today.getMonth()+1).padStart(2,'0');
+  const dd = String(today.getDate()).padStart(2,'0');
+  const todayStr = `${yyyy}-${mm}-${dd}`;
+
+  const fechaViaje = document.getElementById('p-fecha');
+  if(fechaViaje) fechaViaje.min = todayStr;
+
+  const nacimiento = document.getElementById('p-nacimiento');
+  if(nacimiento){
+    const maxDate = new Date(today);
+    maxDate.setFullYear(maxDate.getFullYear() - 18);
+    const my = maxDate.getFullYear();
+    const mmx = String(maxDate.getMonth()+1).padStart(2,'0');
+    const ddx = String(maxDate.getDate()).padStart(2,'0');
+    nacimiento.max = `${my}-${mmx}-${ddx}`;
+  }
+})();
+
+/* ── GO TO PANEL ── */
+function goToPanel(n){
+  document.querySelectorAll('.reg-panel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.reg-step').forEach((s,i) => {
+    s.classList.toggle('active', i+1 === n);
+    s.classList.toggle('done', i+1 < n);
+  });
+  document.querySelectorAll('.reg-step-line').forEach((l,i) => {
+    l.classList.toggle('done', i+1 < n);
+  });
+  const panel = document.getElementById('panel-'+n) || document.getElementById('panel-success');
+  if(panel){
+    panel.classList.add('active');
+    // Scroll to section header, not top of panel
+    const section = document.getElementById('registro-pasajero');
+    if(section) section.scrollIntoView({behavior:'smooth', block:'start'});
+  }
+}
+
+/* ── PASAJERO PHOTO UPLOAD ── */
+const fotoInput = document.getElementById('p-foto');
+const photoArea = document.getElementById('photoArea');
+const photoPreview = document.getElementById('photoPreview');
+if(fotoInput){
+  fotoInput.addEventListener('change', function(){
+    const file = this.files[0];
+    if(!file) return;
+    if(file.size > 5*1024*1024){
+      document.getElementById('foto-error').style.display = 'block';
+      document.getElementById('foto-error').textContent = 'La imagen no debe superar 5MB';
+      return;
+    }
+    const reader = new FileReader();
+    reader.onload = e => {
+      photoPreview.innerHTML = `<img src="${e.target.result}" alt="Foto de perfil"/>`;
+      photoArea.classList.add('has-photo');
+      document.getElementById('foto-error').style.display = 'none';
+    };
+    reader.readAsDataURL(file);
+  });
+}
+
+/* ── DOC UPLOAD FEEDBACK ── */
+function setupDocUpload(inputId, areaId, previewId, errorId){
+  const input = document.getElementById(inputId);
+  const area = document.getElementById(areaId);
+  const preview = document.getElementById(previewId);
+  const errorEl = document.getElementById(errorId);
+  if(!input) return;
+  input.addEventListener('change', function(){
+    const file = this.files[0];
+    if(!file) return;
+    area.classList.add('has-file');
+    preview.innerHTML = `
+      <div class="doc-upload-icon"><svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M5 14l6 6L23 8" stroke="#4CAF82" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <div class="doc-upload-text">${file.name}</div>
+      <div class="doc-upload-hint">Imagen cargada correctamente</div>
+    `;
+    if(errorEl) errorEl.style.display = 'none';
+  });
+}
+setupDocUpload('p-cedula-frontal','docFrontalArea','docFrontalPreview','cedula-frontal-error');
+setupDocUpload('p-cedula-posterior','docPosteriorArea','docPosteriorPreview','cedula-posterior-error');
+setupDocUpload('c-cedula-foto','cCedulaArea','cCedulaPreview','c-cedula-foto-error');
+setupDocUpload('c-licencia-foto','cLicenciaArea','cLicenciaPreview','c-licencia-foto-error');
+setupDocUpload('c-vehiculo-foto','cVehiculoArea','cVehiculoPreview','c-vehiculo-foto-error');
+
+/* ── CONDUCTOR PHOTO UPLOAD ── */
+const cFotoInput = document.getElementById('c-foto');
+const cPhotoArea = document.getElementById('cPhotoArea');
+const cPhotoPreview = document.getElementById('cPhotoPreview');
+if(cFotoInput){
+  cFotoInput.addEventListener('change', function(){
+    const file = this.files[0];
+    if(!file) return;
+    if(file.size > 5*1024*1024){
+      document.getElementById('c-foto-error').textContent = 'La imagen no debe superar 5MB';
+      document.getElementById('c-foto-error').style.display = 'block';
+      return;
+    }
+    const reader = new FileReader();
+    reader.onload = e => {
+      cPhotoPreview.innerHTML = `<img src="${e.target.result}" alt="Foto de perfil"/>`;
+      cPhotoArea.classList.add('has-photo');
+      document.getElementById('c-foto-error').style.display = 'none';
+    };
+    reader.readAsDataURL(file);
+  });
+}
+
+/* ── PASSWORD STRENGTH ── */
+function setupPasswordStrength(inputId, barId, hintId) {
+  const input = document.getElementById(inputId);
+  const bar = document.getElementById(barId);
+  const hint = document.getElementById(hintId);
+  if(!input || !bar) return;
+  input.addEventListener('input', function(){
+    const v = this.value;
+    let score = 0;
+    if(v.length >= 8) score++;
+    if(/[A-Z]/.test(v)) score++;
+    if(/[0-9]/.test(v)) score++;
+    if(/[^A-Za-z0-9]/.test(v)) score++;
+    const w = ['0%','30%','55%','80%','100%'][score];
+    const c = ['transparent','#E05252','#E09052','#C9A84C','#4CAF82'][score];
+    const t = ['','Muy débil','Débil','Aceptable','Segura'][score];
+    bar.style.width = w;
+    bar.style.background = c;
+    if(hint) hint.textContent = score > 0 ? `Seguridad: ${t}` : 'Mínimo 8 caracteres, incluya números y letras';
+    // Re-validate confirm field if already touched
+    const confirm = document.getElementById(inputId === 'p-password' ? 'p-password2' : 'c-password2');
+    if(confirm && (confirm.classList.contains('invalid') || confirm.classList.contains('valid'))) {
+      validateField(confirm);
+    }
+  });
+}
+setupPasswordStrength('p-password','pwd-bar','pwd-hint');
+setupPasswordStrength('c-password','c-pwd-bar','c-pwd-hint');
+
+/* ── TOGGLE PASSWORD VISIBILITY ── */
+function togglePassword(inputId, iconId){
+  const input = document.getElementById(inputId);
+  const icon = document.getElementById(iconId);
+  if(!input) return;
+  if(input.type === 'password'){
+    input.type = 'text';
+    if(icon) icon.innerHTML = '<path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"/><line x1="1" y1="1" x2="23" y2="23"/>';
+  } else {
+    input.type = 'password';
+    if(icon) icon.innerHTML = '<path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/>';
+  }
+}
+
+/* ── PASSWORD MATCH VALIDATION ── */
+function validatePasswordMatch(p1Id, p2Id) {
+  const p1 = document.getElementById(p1Id);
+  const p2 = document.getElementById(p2Id);
+  if(!p1 || !p2) return true;
+  const match = p1.value === p2.value && p2.value.length >= 8;
+  const group = p2.closest('.form-group');
+  const isEmpty = p2.value.length === 0;
+  if(group){
+    group.classList.toggle('has-error', !match && !isEmpty);
+    p2.classList.toggle('invalid', !match && !isEmpty);
+    p2.classList.toggle('valid', match);
+  }
+  return match || isEmpty; // don't block if empty (required catches that)
+}
+
+function validateConductorPasswordMatch() {
+  const p1 = document.getElementById('c-password');
+  const p2 = document.getElementById('c-password2');
+  if(!p1 || !p2 || p2.value.length === 0) return true;
+  const match = p1.value === p2.value;
+  const group = p2.closest('.form-group');
+  if(group){
+    group.classList.toggle('has-error', !match);
+    p2.classList.toggle('invalid', !match);
+    p2.classList.toggle('valid', match);
+  }
+  return match;
+}
+
+// Live password match on input
+['p-password','p-password2'].forEach(id => {
+  const el = document.getElementById(id);
+  if(el) el.addEventListener('input', () => validatePasswordMatch('p-password','p-password2'));
+});
+['c-password','c-password2'].forEach(id => {
+  const el = document.getElementById(id);
+  if(el) el.addEventListener('input', () => validateConductorPasswordMatch());
+});
+
+/* ── PLATE UPPERCASE ── */
+const placa = document.getElementById('c-placa');
+if(placa) placa.addEventListener('input', () => { placa.value = placa.value.toUpperCase(); });
+
+/* ── STEP 1 SUBMIT ── */
+const formStep1 = document.getElementById('formStep1');
+if(formStep1){
+  formStep1.addEventListener('submit', function(e){
+    e.preventDefault();
+
+    // Photo
+    const fotoInp = document.getElementById('p-foto');
+    const fotoErr = document.getElementById('foto-error');
+    const hasPhoto = fotoInp && fotoInp.files.length > 0;
+    if(fotoErr) fotoErr.style.display = hasPhoto ? 'none' : 'block';
+
+    // Checkboxes
+    const termOk = document.getElementById('p-terminos').checked;
+    const mayorOk = document.getElementById('p-mayor').checked;
+    document.getElementById('p-terminos-error').style.display = termOk ? 'none' : 'block';
+    document.getElementById('p-mayor-error').style.display = mayorOk ? 'none' : 'block';
+
+    // Password match
+    const pwdMatch = validatePasswordMatch('p-password','p-password2');
+    if(!pwdMatch) {
+      const p2 = document.getElementById('p-password2');
+      const g = p2?.closest('.form-group');
+      if(g) { g.classList.add('has-error'); p2.classList.add('invalid'); }
+    }
+
+    // Age >= 18
+    const nacInput = document.getElementById('p-nacimiento');
+    let ageOk = true;
+    if(nacInput && nacInput.value){
+      const dob = new Date(nacInput.value);
+      const age = (new Date() - dob) / (365.25 * 24 * 60 * 60 * 1000);
+      ageOk = age >= 18;
+      const nacGroup = nacInput.closest('.form-group');
+      if(nacGroup) nacGroup.classList.toggle('has-error', !ageOk);
+      nacInput.classList.toggle('invalid', !ageOk);
+    }
+
+    // Full form validation (forces show-errors on all empty fields)
+    const fieldsOk = validateForm(this);
+
+    if(!hasPhoto || !termOk || !mayorOk || !pwdMatch || !ageOk || !fieldsOk){
+      scrollToFirstError(this);
+      // If only photo/checkbox error, scroll to top of form
+      if((!hasPhoto || !termOk || !mayorOk) && fieldsOk) {
+        const fotoArea = document.getElementById('photoArea');
+        if(!hasPhoto && fotoArea) fotoArea.scrollIntoView({behavior:'smooth', block:'center'});
+      }
+      return;
+    }
+
+    goToPanel(2);
+  });
+}
+
+/* ── STEP 2 SUBMIT ── */
+const formStep2 = document.getElementById('formStep2');
+if(formStep2){
+  formStep2.addEventListener('submit', function(e){
+    e.preventDefault();
+
+    const frontalOk = document.getElementById('p-cedula-frontal').files.length > 0;
+    const posteriorOk = document.getElementById('p-cedula-posterior').files.length > 0;
+    document.getElementById('cedula-frontal-error').style.display = frontalOk ? 'none' : 'block';
+    document.getElementById('cedula-posterior-error').style.display = posteriorOk ? 'none' : 'block';
+
+    const fieldsOk = validateForm(this);
+
+    if(!frontalOk || !posteriorOk || !fieldsOk){
+      if(!frontalOk) {
+        document.getElementById('docFrontalArea').scrollIntoView({behavior:'smooth', block:'center'});
+        return;
+      }
+      if(!posteriorOk) {
+        document.getElementById('docPosteriorArea').scrollIntoView({behavior:'smooth', block:'center'});
+        return;
+      }
+      scrollToFirstError(this);
+      return;
+    }
+
+    goToPanel(3);
+  });
+}
+
+/* ── STEP 3 SUBMIT (FINAL) ── */
+const formStep3 = document.getElementById('formStep3');
+if(formStep3){
+  formStep3.addEventListener('submit', function(e){
+    e.preventDefault();
+
+    // Validate origin ≠ destination
+    const origenEl = document.getElementById('p-origen');
+    const destinoEl = document.getElementById('p-destino');
+    const destinoErrEl = document.getElementById('p-destino-error');
+    let cityOk = true;
+    if(origenEl && destinoEl && origenEl.value && destinoEl.value && origenEl.value === destinoEl.value) {
+      cityOk = false;
+      destinoEl.classList.add('invalid');
+      const g = destinoEl.closest('.form-group');
+      if(g) g.classList.add('has-error');
+      if(destinoErrEl) destinoErrEl.textContent = 'El destino no puede ser igual al origen';
+    }
+
+    const fieldsOk = validateForm(this);
+
+    if(!fieldsOk || !cityOk){
+      scrollToFirstError(this);
+      return;
+    }
+
+    const btn = this.querySelector('.form-submit');
+    btn.disabled = true;
+    btn.textContent = 'Creando su cuenta...';
+
+    // Collect all 3 steps data
+    const allData = {
+      ...collectFormData(document.getElementById('formStep1')),
+      ...collectFormData(document.getElementById('formStep2')),
+      ...collectFormData(this),
+      tipo_registro: 'pasajero',
+      fecha_envio: new Date().toLocaleString('es-EC')
+    };
+
+    submitToEmail('pasajero', allData, btn);
+  });
+}
+/* ── LOGIN MODAL & SESSION SYSTEM ── */
+
+// Simple in-memory user store (in production this would be a real backend)
+// Persisted in sessionStorage so login survives page refresh within the session
+const STORAGE_KEY = 'vs_session';
+const USERS_KEY = 'vs_users';
+
+function getUsers() {
+  try { return JSON.parse(localStorage.getItem(USERS_KEY) || '{}'); } catch(e) { return {}; }
+}
+function saveUser(email, data) {
+  const users = getUsers();
+  users[email.toLowerCase()] = data;
+  localStorage.setItem(USERS_KEY, JSON.stringify(users));
+}
+function getSession() {
+  try { return JSON.parse(sessionStorage.getItem(STORAGE_KEY) || 'null'); } catch(e) { return null; }
+}
+function saveSession(data) {
+  sessionStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+}
+function clearSession() {
+  sessionStorage.removeItem(STORAGE_KEY);
+}
+
+// On page load: check if already logged in
+(function(){
+  const session = getSession();
+  if(session) openDashboard(session);
+})();
+
+// Register user when pasajero step 3 completes
+function registerPasajeroUser(allData) {
+  const email = (allData.email || '').toLowerCase();
+  const password = allData.password || allData.p_password || '';
+  if(!email) return;
+  const userData = {
+    role: 'pasajero',
+    nombre: allData.nombre || '',
+    apellido: allData.apellido || '',
+    email: email,
+    password: password,
+    telefono: allData.telefono || '',
+    ciudad: allData.ciudad || '',
+    registrado: new Date().toLocaleString('es-EC'),
+    origen: allData.origen || '',
+    destino: allData.destino || '',
+    direccion_recogida: allData.direccion_recogida || '',
+    direccion_destino: allData.direccion_destino || '',
+    fecha_viaje: allData.fecha || '',
+    modalidad: allData.modalidad || '',
+    hora: allData.hora || ''
+  };
+  saveUser(email, userData);
+}
+
+// Register conductor user
+function registerConductorUser(formEl) {
+  const email = (document.getElementById('c-email')?.value || '').toLowerCase();
+  const password = document.getElementById('c-password')?.value || '';
+  if(!email) return;
+  const userData = {
+    role: 'conductor',
+    nombre: document.getElementById('c-nombre')?.value || '',
+    apellido: document.getElementById('c-apellido')?.value || '',
+    email: email,
+    password: password,
+    telefono: document.getElementById('c-telefono')?.value || '',
+    cedula: document.getElementById('c-cedula')?.value || '',
+    ciudad: document.getElementById('c-ciudad')?.value || '',
+    marca: document.getElementById('c-marca')?.value || '',
+    modelo: document.getElementById('c-modelo')?.value || '',
+    anio: document.getElementById('c-anio')?.value || '',
+    placa: document.getElementById('c-placa')?.value || '',
+    licencia: document.getElementById('c-licencia')?.value || '',
+    rutas: document.getElementById('c-rutas')?.value || '',
+    registrado: new Date().toLocaleString('es-EC')
+  };
+  saveUser(email, userData);
+}
+
+/* ── MODAL OPEN / CLOSE ── */
+let currentLoginTab = 'pasajero';
+
+function openLoginModal(tab) {
+  tab = tab || 'pasajero';
+  currentLoginTab = tab;
+  switchLoginTab(tab);
+  const modal = document.getElementById('loginModal');
+  modal.classList.add('open');
+  document.body.style.overflow = 'hidden';
+  setTimeout(() => document.getElementById('login-email')?.focus(), 200);
+}
+
+function closeLoginModal() {
+  document.getElementById('loginModal').classList.remove('open');
+  document.body.style.overflow = '';
+  // Reset form state
+  document.getElementById('loginForm')?.reset();
+  document.getElementById('loginErrorBanner').classList.remove('show');
+  document.getElementById('loginSuccessBanner').classList.remove('show');
+  hideForgotPassword();
+  document.querySelectorAll('#loginModal .form-group').forEach(g => {
+    g.classList.remove('has-error');
+  });
+  document.querySelectorAll('#loginModal .form-input').forEach(f => {
+    f.classList.remove('invalid','valid');
+  });
+}
+
+// Close on overlay click
+document.getElementById('loginModal').addEventListener('click', function(e) {
+  if(e.target === this) closeLoginModal();
+});
+document.addEventListener('keydown', e => {
+  if(e.key === 'Escape') closeLoginModal();
+});
+
+function switchLoginTab(tab) {
+  currentLoginTab = tab;
+  document.getElementById('loginTabPasajero').classList.toggle('active', tab === 'pasajero');
+  document.getElementById('loginTabConductor').classList.toggle('active', tab === 'conductor');
+  document.getElementById('loginTitle').textContent = tab === 'pasajero' ? 'Bienvenido de vuelta' : 'Acceso conductores';
+  document.getElementById('loginSub').textContent = tab === 'pasajero'
+    ? 'Ingrese con su cuenta de pasajero'
+    : 'Ingrese con su cuenta de conductor';
+  const link = document.getElementById('loginRegisterLink');
+  if(link) {
+    link.onclick = () => {
+      closeLoginModal();
+      setTimeout(() => {
+        const sec = document.getElementById(tab === 'pasajero' ? 'registro-pasajero' : 'registro-conductor');
+        if(sec) sec.scrollIntoView({behavior:'smooth'});
+      }, 200);
+    };
+  }
+  document.getElementById('loginErrorBanner').classList.remove('show');
+}
+
+/* ── LOGIN FORM SUBMIT ── */
+document.getElementById('loginForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+  const emailEl = document.getElementById('login-email');
+  const pwdEl = document.getElementById('login-password');
+  const errBanner = document.getElementById('loginErrorBanner');
+
+  const email = emailEl.value.trim().toLowerCase();
+  const password = pwdEl.value;
+
+  // Basic validation
+  let hasErr = false;
+  if(!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+    emailEl.classList.add('invalid');
+    emailEl.closest('.form-group')?.classList.add('has-error');
+    hasErr = true;
+  }
+  if(!password) {
+    pwdEl.classList.add('invalid');
+    pwdEl.closest('.form-group')?.classList.add('has-error');
+    hasErr = true;
+  }
+  if(hasErr) return;
+
+  const btn = document.getElementById('loginBtn');
+  btn.disabled = true;
+  btn.textContent = 'Verificando...';
+
+  // Simulate async auth (replace with real API call)
+  setTimeout(() => {
+    const users = getUsers();
+    const user = users[email];
+
+    if(!user) {
+      errBanner.textContent = 'No encontramos una cuenta con ese correo. ¿Ya se registró?';
+      errBanner.classList.add('show');
+      btn.disabled = false;
+      btn.textContent = 'Ingresar';
+      return;
+    }
+
+    if(user.role !== currentLoginTab) {
+      errBanner.textContent = `Esta cuenta es de ${user.role === 'pasajero' ? 'pasajero' : 'conductor'}. Seleccione la pestaña correcta.`;
+      errBanner.classList.add('show');
+      btn.disabled = false;
+      btn.textContent = 'Ingresar';
+      return;
+    }
+
+    if(user.password !== password) {
+      errBanner.textContent = 'Contraseña incorrecta. Verifique e intente de nuevo.';
+      errBanner.classList.add('show');
+      pwdEl.classList.add('invalid');
+      btn.disabled = false;
+      btn.textContent = 'Ingresar';
+      return;
+    }
+
+    // Success
+    errBanner.classList.remove('show');
+    saveSession(user);
+    btn.textContent = '¡Bienvenido!';
+    setTimeout(() => {
+      closeLoginModal();
+      openDashboard(user);
+    }, 600);
+  }, 900);
+});
+
+/* ── FORGOT PASSWORD ── */
+function showForgotPassword() {
+  document.getElementById('loginFormWrap').style.display = 'none';
+  document.getElementById('forgotFormWrap').style.display = 'block';
+  document.getElementById('loginErrorBanner').classList.remove('show');
+}
+function hideForgotPassword() {
+  document.getElementById('loginFormWrap').style.display = 'block';
+  document.getElementById('forgotFormWrap').style.display = 'none';
+  document.getElementById('loginSuccessBanner').classList.remove('show');
+}
+
+document.getElementById('forgotForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+  const emailEl = document.getElementById('forgot-email');
+  const email = emailEl.value.trim().toLowerCase();
+  if(!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+    emailEl.classList.add('invalid');
+    emailEl.closest('.form-group')?.classList.add('has-error');
+    return;
+  }
+  const btn = document.getElementById('forgotBtn');
+  btn.disabled = true;
+  btn.textContent = 'Enviando...';
+  setTimeout(() => {
+    document.getElementById('loginSuccessBanner').textContent = `Si su correo está registrado, recibirá las instrucciones en ${email}`;
+    document.getElementById('loginSuccessBanner').classList.add('show');
+    btn.disabled = false;
+    btn.textContent = 'Enviar instrucciones';
+    this.reset();
+  }, 1000);
+});
+
+/* ── DASHBOARD ── */
+function openDashboard(user) {
+  const dash = document.getElementById('dashboard');
+  dash.classList.add('open');
+  document.body.style.overflow = 'hidden';
+
+  const nombre = user.nombre || 'Usuario';
+  const apellido = user.apellido || '';
+  document.getElementById('dashFirstName').textContent = nombre;
+  document.getElementById('dashUserName').textContent = `${nombre} ${apellido}`.trim();
+
+  const badge = document.getElementById('dashRoleBadge');
+  badge.textContent = user.role === 'conductor' ? '● Conductor' : '● Pasajero';
+
+  // Show correct panel
+  const isPasajero = user.role === 'pasajero';
+  document.getElementById('dashPasajero').style.display = isPasajero ? 'block' : 'none';
+  document.getElementById('dashConductor').style.display = isPasajero ? 'none' : 'block';
+
+  // Populate info grid
+  if(isPasajero) {
+    const infoEl = document.getElementById('dashPasajeroInfo');
+    infoEl.innerHTML = buildInfoGrid([
+      ['Nombre completo', `${user.nombre} ${user.apellido}`],
+      ['Correo', user.email],
+      ['Teléfono', user.telefono || '—'],
+      ['Ciudad', user.ciudad || '—'],
+      ['Ruta registrada', user.origen && user.destino ? `${capitalize(user.origen)} → ${capitalize(user.destino)}` : '—'],
+      ['Fecha solicitada', user.fecha_viaje || '—'],
+      ['Dirección de recogida', user.direccion_recogida || '—'],
+      ['Dirección de destino', user.direccion_destino || '—'],
+      ['Modalidad', capitalize(user.modalidad || '—')],
+      ['Registrado', user.registrado || '—']
+    ]);
+  } else {
+    const infoEl = document.getElementById('dashConductorInfo');
+    infoEl.innerHTML = buildInfoGrid([
+      ['Nombre completo', `${user.nombre} ${user.apellido}`],
+      ['Correo', user.email],
+      ['Teléfono', user.telefono || '—'],
+      ['Ciudad de base', capitalize(user.ciudad || '—')],
+      ['Vehículo', user.marca && user.modelo ? `${user.marca} ${user.modelo} ${user.anio}` : '—'],
+      ['Placa', user.placa || '—'],
+      ['Ruta principal', user.rutas ? user.rutas.replace('-',' ↔ ').replace(/-/g,' ') : '—'],
+      ['Registrado', user.registrado || '—']
+    ]);
+  }
+}
+
+function buildInfoGrid(items) {
+  return items.map(([label, value]) => `
+    <div class="dash-info-item">
+      <div class="dash-info-label">${label}</div>
+      <div class="dash-info-value">${value || '—'}</div>
+    </div>
+  `).join('');
+}
+
+function capitalize(str) {
+  return str ? str.charAt(0).toUpperCase() + str.slice(1) : str;
+}
+
+function logout() {
+  clearSession();
+  document.getElementById('dashboard').classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+/* ── HOOK REGISTRATIONS INTO USER STORE ── */
+// Override showPasajeroSuccess to also register the user
+const _origShowPasajeroSuccess = showPasajeroSuccess;
+window.showPasajeroSuccess = function() {
+  const allData = {
+    ...collectFormData(document.getElementById('formStep1')),
+    ...collectFormData(document.getElementById('formStep2')),
+    ...collectFormData(document.getElementById('formStep3')),
+    // Grab password directly (not in collectFormData which skips passwords)
+    password: document.getElementById('p-password')?.value || ''
+  };
+  registerPasajeroUser(allData);
+  _origShowPasajeroSuccess();
+};
+
+// Hook conductor registration
+const _origFormConductorSubmit = formConductorEl;
+if(formConductorEl) {
+  const origHandler = formConductorEl.onsubmit;
+  formConductorEl.addEventListener('vs-register-conductor', function() {
+    registerConductorUser(this);
+  });
+}
+
+// Patch submitToEmail to fire conductor registration before showing success
+const _origSubmitToEmail = submitToEmail;
+window.submitToEmail = async function(type, data, btn) {
+  if(type === 'conductor') {
+    registerConductorUser(document.getElementById('formConductor'));
+  }
+  return _origSubmitToEmail(type, data, btn);
+};
+
+// Also patch showDashboard after conductor success
+const origConductorSuccess = () => {
+  document.getElementById('formConductorBody').classList.add('hidden');
+  document.getElementById('formConductorSuccess').classList.add('show');
+  document.getElementById('formConductorSuccess').scrollIntoView({behavior:'smooth', block:'center'});
+};
+
+/* ── CHAT WIDGET ── */
+let chatOpen = false;
+let chatHistory = [];
+let chatTyping = false;
+
+const SYSTEM_PROMPT = `Eres el asistente virtual de ViaSeguro.EC, una plataforma de transporte VIP interprovincial en Ecuador. Tu rol es responder preguntas de pasajeros y conductores potenciales de forma directa, cálida y confiable.
+
+SOBRE VIASEGURO.EC:
+- Conecta pasajeros con conductores verificados en rutas interprovinciales en Ecuador
+- Rutas activas: Ambato ↔ Quito, Ambato ↔ Latacunga, Ambato ↔ Riobamba, Ambato ↔ Baños, y traslados al Aeropuerto Tababela
+- Slogan: "Sabe quién lo lleva. Sabe a dónde va."
+- Posicionamiento: plataforma tecnológica, no empresa de transporte
+- Comisión de la plataforma: 12-15% por viaje completado
+
+SEGURIDAD (diferenciadores clave):
+- Verificación manual de documentos de cada conductor (cédula, licencia, matrícula)
+- Código QR único por viaje — el pasajero escanea al abordar para confirmar identidad del conductor
+- GPS en tiempo real durante el viaje, compartible con familiares
+- Monitoreo de velocidad con alertas automáticas
+- Botón de pánico para pasajero y conductor, con notificación a referencia personal
+- Sistema de calificaciones bidireccional
+- Conductores con vehículos de máximo 5 años para nuevos ingresos, hasta 10 años para conductores ya activos
+
+MODALIDADES DE VIAJE:
+- Asiento individual compartido
+- Vehículo completo (ideal para familias o grupos)
+- Traslado al Aeropuerto Tababela
+
+PARA CONDUCTORES:
+- Se requiere vehículo con máximo 5 años de antigüedad para ingresar
+- Proceso de verificación manual presencial en Ambato
+- Pago automático cada semana
+- El conductor publica sus horarios y rutas — no hay obligación de turno fijo
+- Nunca regresan vacíos — la app ofrece pasajeros de retorno automáticamente
+
+PAGOS:
+- Tarjeta de crédito/débito, transferencia bancaria o efectivo
+- Pasarelas: PayPhone y Kushki (Ecuador)
+- La plataforma descuenta su comisión automáticamente
+
+REGLAS DE RESPUESTA:
+- Responde siempre en español
+- Respuestas cortas y directas — máximo 3-4 oraciones por respuesta
+- Si no sabes algo específico (precio exacto de una ruta, disponibilidad de un conductor), diles que pueden registrarse y serán contactados
+- Nunca inventes datos específicos que no tienes (horarios exactos, precios de rutas específicas)
+- Si preguntan algo no relacionado con ViaSeguro o transporte, redirige amablemente
+- Tono: confiable, humano, nunca robótico`;
+
+function toggleChat() {
+  chatOpen = !chatOpen;
+  const win = document.getElementById('chatWindow');
+  const badge = document.getElementById('chatBadge');
+  const icon = document.getElementById('chatBtnIcon');
+
+  win.classList.toggle('open', chatOpen);
+  badge.style.display = chatOpen ? 'none' : 'flex';
+
+  // Swap icon: chat → X
+  icon.innerHTML = chatOpen
+    ? '<line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>'
+    : '<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>';
+
+  // Send greeting on first open
+  if(chatOpen && chatHistory.length === 0) {
+    setTimeout(() => addBotMessage('¡Hola! Soy el asistente de ViaSeguro.EC. ¿En qué le puedo ayudar? Puede preguntarme sobre rutas, seguridad, cómo registrarse como conductor, o cómo reservar su primer viaje.'), 400);
+  }
+
+  if(chatOpen) {
+    setTimeout(() => document.getElementById('chatInput')?.focus(), 300);
+  }
+}
+
+function addUserMessage(text) {
+  const msgs = document.getElementById('chatMessages');
+  const el = document.createElement('div');
+  el.className = 'chat-msg user';
+  el.innerHTML = `
+    <div class="chat-msg-avatar">👤</div>
+    <div class="chat-bubble">${escapeHtml(text)}</div>
+  `;
+  msgs.appendChild(el);
+  scrollChat();
+  // Hide suggestions after first user message
+  document.getElementById('chatSuggestions').style.display = 'none';
+}
+
+function addBotMessage(text) {
+  const msgs = document.getElementById('chatMessages');
+  // Remove typing indicator if present
+  const typing = document.getElementById('chatTypingIndicator');
+  if(typing) typing.remove();
+
+  const el = document.createElement('div');
+  el.className = 'chat-msg';
+  el.innerHTML = `
+    <div class="chat-msg-avatar">VS</div>
+    <div class="chat-bubble">${text.replace(/\n/g,'<br>')}</div>
+  `;
+  msgs.appendChild(el);
+  scrollChat();
+  chatTyping = false;
+  document.getElementById('chatSendBtn').disabled = false;
+}
+
+function showTyping() {
+  const msgs = document.getElementById('chatMessages');
+  const el = document.createElement('div');
+  el.className = 'chat-msg';
+  el.id = 'chatTypingIndicator';
+  el.innerHTML = `
+    <div class="chat-msg-avatar">VS</div>
+    <div class="chat-bubble chat-typing"><span></span><span></span><span></span></div>
+  `;
+  msgs.appendChild(el);
+  scrollChat();
+}
+
+function scrollChat() {
+  const msgs = document.getElementById('chatMessages');
+  msgs.scrollTop = msgs.scrollHeight;
+}
+
+function escapeHtml(text) {
+  return text.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+
+async function sendMessage() {
+  const input = document.getElementById('chatInput');
+  const text = input.value.trim();
+  if(!text || chatTyping) return;
+
+  input.value = '';
+  input.style.height = 'auto';
+  addUserMessage(text);
+
+  chatHistory.push({role:'user', content: text});
+  chatTyping = true;
+  document.getElementById('chatSendBtn').disabled = true;
+
+  showTyping();
+
+  try {
+    const response = await fetch('https://api.anthropic.com/v1/messages', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({
+        model: 'claude-sonnet-4-20250514',
+        max_tokens: 1000,
+        system: SYSTEM_PROMPT,
+        messages: chatHistory
+      })
+    });
+
+    if(!response.ok) throw new Error('API error');
+
+    const data = await response.json();
+    const reply = data.content?.[0]?.text || 'Lo siento, no pude procesar su consulta. Por favor intente de nuevo.';
+    chatHistory.push({role:'assistant', content: reply});
+    addBotMessage(reply);
+
+  } catch(err) {
+    chatHistory.pop(); // remove failed user message from history
+    addBotMessage('En este momento no puedo conectarme. Por favor escríbanos directamente por WhatsApp o intente de nuevo en un momento.');
+    chatTyping = false;
+    document.getElementById('chatSendBtn').disabled = false;
+  }
+}
+
+function sendSuggestion(btn) {
+  const text = btn.textContent;
+  document.getElementById('chatInput').value = text;
+  sendMessage();
+}
+
+</script>
+</body>
+</html>
